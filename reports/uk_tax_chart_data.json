@@ -1,0 +1,3733 @@
+{
+ "receipts_by_tax_2025_26": [
+  {
+   "name": "Income tax",
+   "category": "household_direct",
+   "visibility": "visible",
+   "value_bn": 329.3,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "1_household_legal"
+  },
+  {
+   "name": "NICs: employee Class 1",
+   "category": "household_direct",
+   "visibility": "visible",
+   "value_bn": 49.4,
+   "basis": "HMRC cash receipts (NS_Table, Table 2), 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods",
+   "bucket": "1_household_legal",
+   "note": "OBR does not split NICs; split uses HMRC cash. OBR NICs total = 204.4"
+  },
+  {
+   "name": "NICs: self-employed Class 2 and 4",
+   "category": "household_direct",
+   "visibility": "visible",
+   "value_bn": 2.6,
+   "basis": "HMRC cash receipts (NS_Table, Table 2), 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods",
+   "bucket": "1_household_legal"
+  },
+  {
+   "name": "NICs: employer Class 1",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "value_bn": 143.9,
+   "basis": "HMRC cash receipts (NS_Table, Table 2), 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "NICs: other classes and cash/accrual difference (OBR 204.4 minus HMRC cash components 195.9)",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "value_bn": 8.5,
+   "basis": "derived: OBR NA total minus HMRC cash components; mixed basis",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "unallocated"
+  },
+  {
+   "name": "VAT",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "value_bn": 180.3,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Corporation tax (incl. Pillar 2)",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "value_bn": 98.3,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Petroleum revenue tax (net repayments)",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "value_bn": -0.4,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Fuel duties",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "value_bn": 24.6,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Business rates",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 33.6,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Council tax (incl. high-value surcharge from 2028)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "value_bn": 50.4,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "1_household_legal"
+  },
+  {
+   "name": "VAT refunds (to public bodies)",
+   "category": "consumption_indirect",
+   "visibility": "invisible",
+   "value_bn": 30.5,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "unallocated",
+   "exclude_from_household_burden": true,
+   "note": "PSNB-neutral gross-up of VAT paid by public bodies; not a burden on households"
+  },
+  {
+   "name": "Capital gains tax",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "value_bn": 24.3,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "1_household_legal"
+  },
+  {
+   "name": "Inheritance tax",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "value_bn": 8.5,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "1_household_legal"
+  },
+  {
+   "name": "Property transaction taxes (SDLT, LBTT, LTT, ATED)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "value_bn": 16.6,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "1_household_legal",
+   "note": "includes some purchases by companies and ATED"
+  },
+  {
+   "name": "Stamp taxes on shares",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "value_bn": 4.7,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Tobacco duties",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "value_bn": 7.5,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Alcohol duties",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "value_bn": 12.4,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Air passenger duty",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "value_bn": 4.6,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Insurance premium tax",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "value_bn": 9.0,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Climate change levy (incl. carbon price support)",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 1.7,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Bank levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 1.5,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Bank surcharge",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 1.2,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Apprenticeship levy",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "value_bn": 4.3,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Digital services tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 0.9,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Other HMRC taxes (customs, betting & gaming, SDIL, PPT, landfill, aggregates, DPT, RPDT, CBAM, vaping)",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "value_bn": 11.2,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Vehicle excise duty paid by households",
+   "category": "household_direct",
+   "visibility": "visible",
+   "value_bn": 5.5,
+   "basis": "ONS Public Sector Finances Appendix D, accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts",
+   "bucket": "1_household_legal",
+   "note": "ONS split; OBR VED total = 8.9"
+  },
+  {
+   "name": "Vehicle excise duty paid by businesses",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 3.5,
+   "basis": "ONS Public Sector Finances Appendix D, accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "TV licence fee receipts",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "value_bn": 3.9,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "3_charge_not_legally_tax",
+   "note": "legally a licence fee; ONS classifies as a tax"
+  },
+  {
+   "name": "Environmental levies (RO, CfD, FiT, Capacity Market, WHD, RAB etc.)",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "value_bn": 13.7,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "3_charge_not_legally_tax",
+   "note": "statutory obligations on energy suppliers; ONS-classified tax; mostly PSNB-neutral"
+  },
+  {
+   "name": "UK Emissions Trading Scheme auction receipts",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "value_bn": 2.1,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "3_charge_not_legally_tax"
+  },
+  {
+   "name": "Energy profits levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 2.8,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Electricity generator levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "value_bn": 0.0,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "2_embedded_passthrough"
+  },
+  {
+   "name": "Other taxes (not itemised by OBR)",
+   "category": "levy_fee",
+   "visibility": "invisible",
+   "value_bn": 13.6,
+   "basis": "OBR national accounts, Oct-2026 EFO Table A.5 (2025-26 outturn)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "bucket": "unallocated",
+   "note": "OBR does not itemise; classification uncertain"
+  }
+ ],
+ "receipts_forecast": [
+  {
+   "year": "2024-25",
+   "total_receipts_bn": 1139,
+   "nat_accounts_taxes_bn": 1013,
+   "tax_to_gdp_pct": 34.5,
+   "receipts_to_gdp_pct": 38.8,
+   "nominal_gdp_bn": 2934,
+   "status": "outturn",
+   "basis": "OBR March 2026 EFO vintage (Table A.5/A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/"
+  },
+  {
+   "year": "2025-26",
+   "total_receipts_bn": 1231,
+   "nat_accounts_taxes_bn": 1105,
+   "tax_to_gdp_pct": 36.0,
+   "receipts_to_gdp_pct": 40.1,
+   "nominal_gdp_bn": 3070,
+   "status": "outturn",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2026-27",
+   "total_receipts_bn": 1316,
+   "nat_accounts_taxes_bn": 1183,
+   "tax_to_gdp_pct": 37.2,
+   "receipts_to_gdp_pct": 41.4,
+   "nominal_gdp_bn": 3180,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2027-28",
+   "total_receipts_bn": 1392,
+   "nat_accounts_taxes_bn": 1249,
+   "tax_to_gdp_pct": 37.9,
+   "receipts_to_gdp_pct": 42.3,
+   "nominal_gdp_bn": 3291,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2028-29",
+   "total_receipts_bn": 1449,
+   "nat_accounts_taxes_bn": 1301,
+   "tax_to_gdp_pct": 38.1,
+   "receipts_to_gdp_pct": 42.4,
+   "nominal_gdp_bn": 3414,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2029-30",
+   "total_receipts_bn": 1513,
+   "nat_accounts_taxes_bn": 1361,
+   "tax_to_gdp_pct": 38.4,
+   "receipts_to_gdp_pct": 42.7,
+   "nominal_gdp_bn": 3543,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2030-31",
+   "total_receipts_bn": 1571,
+   "nat_accounts_taxes_bn": 1415,
+   "tax_to_gdp_pct": 38.5,
+   "receipts_to_gdp_pct": 42.8,
+   "nominal_gdp_bn": 3673,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2031-32",
+   "total_receipts_bn": 1629,
+   "nat_accounts_taxes_bn": 1468,
+   "tax_to_gdp_pct": 38.6,
+   "receipts_to_gdp_pct": 42.9,
+   "nominal_gdp_bn": 3802,
+   "status": "forecast",
+   "basis": "OBR October 2026 EFO (Tables A.5, 4.1, A.9)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  }
+ ],
+ "tax_to_gdp_history": [
+  {
+   "year": "1948-49",
+   "pct": 37.2,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1949-50",
+   "pct": 36.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1950-51",
+   "pct": 36.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1951-52",
+   "pct": 34.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1952-53",
+   "pct": 33.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1953-54",
+   "pct": 31.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1954-55",
+   "pct": 30.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1955-56",
+   "pct": 29.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1956-57",
+   "pct": 29.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1957-58",
+   "pct": 28.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1958-59",
+   "pct": 29.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1959-60",
+   "pct": 28.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1960-61",
+   "pct": 27.9,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1961-62",
+   "pct": 29.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1962-63",
+   "pct": 29.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1963-64",
+   "pct": 28.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1964-65",
+   "pct": 29.2,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1965-66",
+   "pct": 30.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1966-67",
+   "pct": 31.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1967-68",
+   "pct": 32.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1968-69",
+   "pct": 33.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1969-70",
+   "pct": 35.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1970-71",
+   "pct": 33.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1971-72",
+   "pct": 32.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1972-73",
+   "pct": 30.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1973-74",
+   "pct": 30.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1974-75",
+   "pct": 32.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1975-76",
+   "pct": 33.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1976-77",
+   "pct": 32.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1977-78",
+   "pct": 31.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1978-79",
+   "pct": 30.4,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1979-80",
+   "pct": 31.2,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1980-81",
+   "pct": 32.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1981-82",
+   "pct": 33.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1982-83",
+   "pct": 33.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1983-84",
+   "pct": 33.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1984-85",
+   "pct": 33.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1985-86",
+   "pct": 32.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1986-87",
+   "pct": 32.4,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1987-88",
+   "pct": 31.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1988-89",
+   "pct": 31.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1989-90",
+   "pct": 30.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1990-91",
+   "pct": 30.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1991-92",
+   "pct": 30.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1992-93",
+   "pct": 29.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1993-94",
+   "pct": 28.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1994-95",
+   "pct": 29.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1995-96",
+   "pct": 30.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1996-97",
+   "pct": 29.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1997-98",
+   "pct": 31.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1998-99",
+   "pct": 31.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "1999-00",
+   "pct": 32.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2000-01",
+   "pct": 33.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2001-02",
+   "pct": 32.2,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2002-03",
+   "pct": 31.4,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2003-04",
+   "pct": 32.2,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2004-05",
+   "pct": 32.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2005-06",
+   "pct": 33.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2006-07",
+   "pct": 33.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2007-08",
+   "pct": 33.4,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2008-09",
+   "pct": 32.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2009-10",
+   "pct": 32.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2010-11",
+   "pct": 33.1,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2011-12",
+   "pct": 33.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2012-13",
+   "pct": 32.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2013-14",
+   "pct": 32.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2014-15",
+   "pct": 32.5,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2015-16",
+   "pct": 32.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2016-17",
+   "pct": 33.4,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2017-18",
+   "pct": 33.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2018-19",
+   "pct": 33.6,
+   "approx": true,
+   "status": "outturn",
+   "basis": "National Accounts taxes % GDP, digitised from OBR Oct-2026 EFO Chart 4.1 (about +/-0.2-0.3pp); not an official number",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2019-20",
+   "pct": 32.9,
+   "approx": false,
+   "status": "outturn",
+   "basis": "OBR Oct-2026 EFO para 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2020-21",
+   "pct": 33.8,
+   "approx": true,
+   "status": "outturn",
+   "basis": "digitised from OBR Oct-2026 EFO Chart 4.1 right panel",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2021-22",
+   "pct": 34.7,
+   "approx": true,
+   "status": "outturn",
+   "basis": "digitised from OBR Oct-2026 EFO Chart 4.1 right panel",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2022-23",
+   "pct": 35.3,
+   "approx": true,
+   "status": "outturn",
+   "basis": "digitised from OBR Oct-2026 EFO Chart 4.1 right panel",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2023-24",
+   "pct": 35.0,
+   "approx": true,
+   "status": "outturn",
+   "basis": "digitised from OBR Oct-2026 EFO Chart 4.1 right panel",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/#chart-4.1"
+  },
+  {
+   "year": "2024-25",
+   "pct": 34.5,
+   "approx": false,
+   "status": "outturn",
+   "basis": "OBR March 2026 EFO Table A.9 (Nov-2025 vintage gave 34.7)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-march-2026/"
+  },
+  {
+   "year": "2025-26",
+   "pct": 36.0,
+   "approx": false,
+   "status": "outturn",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2026-27",
+   "pct": 37.2,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2027-28",
+   "pct": 37.9,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2028-29",
+   "pct": 38.1,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2029-30",
+   "pct": 38.4,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2030-31",
+   "pct": 38.5,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "year": "2031-32",
+   "pct": 38.6,
+   "approx": false,
+   "status": "forecast",
+   "basis": "OBR Oct-2026 EFO Table 4.1",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  }
+ ],
+ "household_by_quintile": [
+  {
+   "quintile": "Bottom",
+   "households_thousands": 5875,
+   "gross_income": 23495,
+   "income_tax": 1674,
+   "nics_employee_selfemployed": 652,
+   "student_loan_repayments": 34,
+   "council_tax_gross": 1545,
+   "council_tax_rebates": -209,
+   "direct_taxes": 3696,
+   "disposable_income": 19799,
+   "vat": 2243,
+   "tobacco_duty": 204,
+   "beer_cider_duty": 77,
+   "wine_spirits_duty": 174,
+   "fuel_duty_final": 336,
+   "ved_final": 186,
+   "tv_licence": 59,
+   "customs_duties": 1,
+   "betting_taxes": 69,
+   "insurance_premium_tax": 115,
+   "air_passenger_duty": 32,
+   "national_lottery_fund": 33,
+   "business_rates_intermediate": 238,
+   "employer_nics_intermediate": 655,
+   "fuel_duty_intermediate": 105,
+   "ved_intermediate": 28,
+   "other_intermediate": 289,
+   "indirect_taxes": 4929,
+   "post_tax_income": 14870,
+   "all_taxes_pct_gross": 36.7,
+   "direct_pct_gross": 15.7,
+   "indirect_pct_gross": 21.0,
+   "indirect_pct_disposable": 24.9,
+   "vat_pct_disposable": 11.3,
+   "indirect_pct_expenditure": 16.5,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "quintile": "2nd",
+   "households_thousands": 5902,
+   "gross_income": 40291,
+   "income_tax": 3162,
+   "nics_employee_selfemployed": 1564,
+   "student_loan_repayments": 62,
+   "council_tax_gross": 1649,
+   "council_tax_rebates": -129,
+   "direct_taxes": 6308,
+   "disposable_income": 33983,
+   "vat": 2864,
+   "tobacco_duty": 360,
+   "beer_cider_duty": 90,
+   "wine_spirits_duty": 205,
+   "fuel_duty_final": 394,
+   "ved_final": 199,
+   "tv_licence": 60,
+   "customs_duties": 1,
+   "betting_taxes": 79,
+   "insurance_premium_tax": 137,
+   "air_passenger_duty": 75,
+   "national_lottery_fund": 63,
+   "business_rates_intermediate": 256,
+   "employer_nics_intermediate": 703,
+   "fuel_duty_intermediate": 113,
+   "ved_intermediate": 30,
+   "other_intermediate": 311,
+   "indirect_taxes": 6072,
+   "post_tax_income": 27911,
+   "all_taxes_pct_gross": 30.7,
+   "direct_pct_gross": 15.7,
+   "indirect_pct_gross": 15.1,
+   "indirect_pct_disposable": 17.9,
+   "vat_pct_disposable": 8.4,
+   "indirect_pct_expenditure": 17.4,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "quintile": "3rd",
+   "households_thousands": 5559,
+   "gross_income": 57463,
+   "income_tax": 5857,
+   "nics_employee_selfemployed": 2837,
+   "student_loan_repayments": 84,
+   "council_tax_gross": 1765,
+   "council_tax_rebates": -62,
+   "direct_taxes": 10482,
+   "disposable_income": 46981,
+   "vat": 3210,
+   "tobacco_duty": 288,
+   "beer_cider_duty": 107,
+   "wine_spirits_duty": 251,
+   "fuel_duty_final": 547,
+   "ved_final": 214,
+   "tv_licence": 62,
+   "customs_duties": 1,
+   "betting_taxes": 139,
+   "insurance_premium_tax": 138,
+   "air_passenger_duty": 115,
+   "national_lottery_fund": 71,
+   "business_rates_intermediate": 283,
+   "employer_nics_intermediate": 779,
+   "fuel_duty_intermediate": 125,
+   "ved_intermediate": 34,
+   "other_intermediate": 345,
+   "indirect_taxes": 6856,
+   "post_tax_income": 40125,
+   "all_taxes_pct_gross": 30.2,
+   "direct_pct_gross": 18.2,
+   "indirect_pct_gross": 11.9,
+   "indirect_pct_disposable": 14.6,
+   "vat_pct_disposable": 6.8,
+   "indirect_pct_expenditure": 17.2,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "quintile": "4th",
+   "households_thousands": 5298,
+   "gross_income": 79737,
+   "income_tax": 10333,
+   "nics_employee_selfemployed": 4527,
+   "student_loan_repayments": 221,
+   "council_tax_gross": 1958,
+   "council_tax_rebates": -26,
+   "direct_taxes": 17012,
+   "disposable_income": 62724,
+   "vat": 4129,
+   "tobacco_duty": 305,
+   "beer_cider_duty": 138,
+   "wine_spirits_duty": 276,
+   "fuel_duty_final": 599,
+   "ved_final": 264,
+   "tv_licence": 63,
+   "customs_duties": 2,
+   "betting_taxes": 107,
+   "insurance_premium_tax": 161,
+   "air_passenger_duty": 92,
+   "national_lottery_fund": 77,
+   "business_rates_intermediate": 318,
+   "employer_nics_intermediate": 874,
+   "fuel_duty_intermediate": 140,
+   "ved_intermediate": 38,
+   "other_intermediate": 388,
+   "indirect_taxes": 8268,
+   "post_tax_income": 54456,
+   "all_taxes_pct_gross": 31.7,
+   "direct_pct_gross": 21.3,
+   "indirect_pct_gross": 10.4,
+   "indirect_pct_disposable": 13.2,
+   "vat_pct_disposable": 6.6,
+   "indirect_pct_expenditure": 16.6,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "quintile": "Top",
+   "households_thousands": 5806,
+   "gross_income": 143345,
+   "income_tax": 31949,
+   "nics_employee_selfemployed": 6698,
+   "student_loan_repayments": 390,
+   "council_tax_gross": 2182,
+   "council_tax_rebates": -4,
+   "direct_taxes": 41215,
+   "disposable_income": 102130,
+   "vat": 5317,
+   "tobacco_duty": 232,
+   "beer_cider_duty": 222,
+   "wine_spirits_duty": 435,
+   "fuel_duty_final": 612,
+   "ved_final": 282,
+   "tv_licence": 68,
+   "customs_duties": 2,
+   "betting_taxes": 99,
+   "insurance_premium_tax": 207,
+   "air_passenger_duty": 190,
+   "national_lottery_fund": 66,
+   "business_rates_intermediate": 406,
+   "employer_nics_intermediate": 1116,
+   "fuel_duty_intermediate": 179,
+   "ved_intermediate": 48,
+   "other_intermediate": 497,
+   "indirect_taxes": 10688,
+   "post_tax_income": 91442,
+   "all_taxes_pct_gross": 36.2,
+   "direct_pct_gross": 28.8,
+   "indirect_pct_gross": 7.5,
+   "indirect_pct_disposable": 10.5,
+   "vat_pct_disposable": 5.2,
+   "indirect_pct_expenditure": 15.4,
+   "stamp_duty_house_purchase": 656,
+   "other_final": 56,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "quintile": "All",
+   "households_thousands": 28440,
+   "gross_income": 68866,
+   "income_tax": 10595,
+   "nics_employee_selfemployed": 3256,
+   "student_loan_repayments": 158,
+   "council_tax_gross": 1820,
+   "council_tax_rebates": -86,
+   "direct_taxes": 15743,
+   "disposable_income": 53123,
+   "vat": 3553,
+   "tobacco_duty": 278,
+   "beer_cider_duty": 127,
+   "wine_spirits_duty": 268,
+   "fuel_duty_final": 498,
+   "ved_final": 229,
+   "tv_licence": 62,
+   "customs_duties": 1,
+   "betting_taxes": 98,
+   "insurance_premium_tax": 151,
+   "air_passenger_duty": 101,
+   "national_lottery_fund": 62,
+   "business_rates_intermediate": 300,
+   "employer_nics_intermediate": 825,
+   "fuel_duty_intermediate": 132,
+   "ved_intermediate": 36,
+   "other_intermediate": 366,
+   "indirect_taxes": 7363,
+   "post_tax_income": 45760,
+   "all_taxes_pct_gross": 33.6,
+   "direct_pct_gross": 22.9,
+   "indirect_pct_gross": 10.7,
+   "indirect_pct_disposable": 13.9,
+   "vat_pct_disposable": 6.7,
+   "indirect_pct_expenditure": 16.4,
+   "stamp_duty_house_purchase": 230,
+   "other_final": 44,
+   "unit": "GBP per household per year (unequivalised means); percentages as stated",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS Effects of taxes and benefits FYE 2024, Tables 2a and 8; quintiles of individuals by equivalised disposable income. Stamp duty and 'other' final suppressed for quintiles 1-4. FYE 2025 edition due 3 Dec 2026",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  }
+ ],
+ "average_household_tax_breakdown": [
+  {
+   "tax": "Income tax",
+   "gbp_per_year": 10595,
+   "ons_class": "direct",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Employee/self-employed NICs",
+   "gbp_per_year": 3256,
+   "ons_class": "direct",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Student loan repayments",
+   "gbp_per_year": 158,
+   "ons_class": "direct (ONS includes; not a tax)",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Council tax and NI rates (net of rebates)",
+   "gbp_per_year": 1734,
+   "ons_class": "direct",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "VAT",
+   "gbp_per_year": 3553,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Tobacco duty",
+   "gbp_per_year": 278,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Beer and cider duty",
+   "gbp_per_year": 127,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Wine and spirits duty",
+   "gbp_per_year": 268,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Fuel duty (final)",
+   "gbp_per_year": 498,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Vehicle excise duty (final)",
+   "gbp_per_year": 229,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "TV licence",
+   "gbp_per_year": 62,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Stamp duty on house purchase",
+   "gbp_per_year": 230,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Customs duties",
+   "gbp_per_year": 1,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Betting taxes",
+   "gbp_per_year": 98,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Insurance premium tax",
+   "gbp_per_year": 151,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Air passenger duty",
+   "gbp_per_year": 101,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "National Lottery fund",
+   "gbp_per_year": 62,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Other final indirect",
+   "gbp_per_year": 44,
+   "ons_class": "indirect final",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Business rates (passed through)",
+   "gbp_per_year": 300,
+   "ons_class": "indirect intermediate",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Employer NICs (passed through)",
+   "gbp_per_year": 825,
+   "ons_class": "indirect intermediate",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Fuel duty (intermediate)",
+   "gbp_per_year": 132,
+   "ons_class": "indirect intermediate",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Vehicle excise duty (intermediate)",
+   "gbp_per_year": 36,
+   "ons_class": "indirect intermediate",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  },
+  {
+   "tax": "Other intermediate taxes",
+   "gbp_per_year": 366,
+   "ons_class": "indirect intermediate",
+   "year": "FYE 2024 (2023/24)",
+   "basis": "ONS ETB Table 2a, all households, mean per household; total direct 15,743 + indirect 7,363 = 23,106 (33.6% of gross income 68,866)",
+   "source": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/theeffectsoftaxesandbenefitsonhouseholdincomefinancialyearending2014/financialyearending2024/etbreferencetablesfye202324final.xlsx"
+  }
+ ],
+ "price_tax_share_examples": [
+  {
+   "item": "Litre of petrol (162.0p pump price, 23 Nov 2026)",
+   "price_gbp": 1.62,
+   "tax_gbp": 0.799,
+   "tax_share_pct": 49,
+   "tax_breakdown": "Fuel duty 52.95p + VAT 27.0p (VAT is charged on duty too; 10.59p of it is VAT on the duty)",
+   "basis": "secondary calculation from statutory duty rate",
+   "source": "https://whereyourmoneygoes.co.uk/tax-on-petrol/"
+  },
+  {
+   "item": "Pint of 4.5% draught beer",
+   "tax_gbp": 0.5,
+   "tax_breakdown": "Alcohol duty: 0.568 l x 4.5% x £19.45 per litre of alcohol (draught rate from 1 Feb 2026) = ~50p, plus VAT at 1/6 of the VAT-inclusive price",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Pint-equivalent of 4.5% non-draught beer (cans/bottles)",
+   "tax_gbp": 0.58,
+   "tax_breakdown": "0.568 l x 4.5% x £22.58 = ~58p duty, plus VAT",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "750ml bottle of 13% wine",
+   "tax_gbp": 2.99,
+   "tax_breakdown": "0.0975 litres of alcohol x £30.62 = ~£2.99 duty, plus VAT at 1/6 of price",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "70cl bottle of 40% spirits",
+   "tax_gbp": 9.52,
+   "tax_breakdown": "0.28 litres of alcohol x £33.99 = ~£9.52 duty, plus VAT",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Pack of 20 cigarettes (minimum duty)",
+   "tax_gbp": 10.38,
+   "tax_breakdown": "Minimum excise tax £518.75 per 1,000 sticks from 1 Oct 2026 = £10.38 per pack at least (16.5% of retail price + £394.09/1,000), plus VAT at 1/6 of price",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates"
+  },
+  {
+   "item": "30g pouch of hand-rolling tobacco",
+   "tax_gbp": 17.23,
+   "tax_breakdown": "£574.30 per kg x 0.03 kg = £17.23 duty, plus VAT",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates"
+  },
+  {
+   "item": "10ml of vaping liquid",
+   "tax_gbp": 2.64,
+   "tax_breakdown": "Vaping Products Duty £2.20 + 44p VAT charged on the duty (plus VAT on the product)",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "330ml can of full-sugar soft drink (8g+ sugar/100ml)",
+   "tax_gbp": 0.09,
+   "tax_breakdown": "SDIL £2.78 per 10 litres x 0.33 l = ~9.2p (levy on producer), plus VAT",
+   "basis": "derived from statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Short-haul economy flight (Band A, per departing passenger)",
+   "tax_gbp": 15,
+   "tax_breakdown": "Air Passenger Duty reduced rate £15 (2026-27)",
+   "basis": "statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Long-haul economy flight to e.g. USA (Band B)",
+   "tax_gbp": 102,
+   "tax_breakdown": "APD reduced rate £102 (2026-27)",
+   "basis": "statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Long-haul premium/business flight (Band B)",
+   "tax_gbp": 244,
+   "tax_breakdown": "APD standard rate £244 (2026-27)",
+   "basis": "statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Private jet passenger, Band C",
+   "tax_gbp": 1141,
+   "tax_breakdown": "APD higher rate £1,141 (2026-27)",
+   "basis": "statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Car insurance policy (average)",
+   "tax_gbp": 68,
+   "tax_breakdown": "Insurance Premium Tax at 12% of premium; press estimate of £68 per driver",
+   "basis": "press estimate",
+   "source": "https://www.msn.com/en-gb/news/other/hmrcs-insurance-premium-tax-now-adds-68-to-every-drivers-car-cover/ar-AA2cmpyC"
+  },
+  {
+   "item": "Motor plus home insurance (combined)",
+   "tax_gbp": 100,
+   "tax_breakdown": "IPT 'nearly £100' per household per ABI",
+   "basis": "trade body estimate",
+   "source": "https://www.aol.com/abi-urges-cut-tax-adding-000100350.html"
+  },
+  {
+   "item": "Typical dual-fuel energy bill, Oct-Dec 2026 cap (annualised)",
+   "price_gbp": 1723,
+   "tax_gbp": 175.8,
+   "tax_breakdown": "Policy costs £96.39 + Capacity Market £38.44 + VAT on gas £40.97 (electricity VAT 0%); CfD sits inside wholesale and is excluded",
+   "basis": "Ofgem cap model, GB average, Direct Debit, revised TDCV; sum is derived",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "item": "Typical dual-fuel energy bill, Jan-Mar 2027 cap (annualised)",
+   "price_gbp": 2166,
+   "tax_gbp": 189.32,
+   "tax_breakdown": "Policy costs £96.39 + Capacity Market £38.44 + VAT on gas £54.49",
+   "basis": "Ofgem cap model; sum is derived",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "item": "TV licence (colour, 2026-27)",
+   "price_gbp": 180,
+   "tax_gbp": 180,
+   "tax_breakdown": "Whole fee; ONS-classified tax, legally a licence fee",
+   "basis": "statutory fee",
+   "source": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627"
+  },
+  {
+   "item": "Car tax: post-2017 car, standard rate",
+   "price_gbp": 200,
+   "tax_gbp": 200,
+   "tax_breakdown": "VED standard rate £200 (2026-27)",
+   "basis": "statutory rate",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "item": "Car tax: car listed over £40,000, years 2-6",
+   "price_gbp": 640,
+   "tax_gbp": 640,
+   "tax_breakdown": "VED £200 + Expensive Car Supplement £440",
+   "basis": "statutory rates (ECS year inferred from Annex A)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  }
+ ],
+ "energy_bill_breakdown": [
+  {
+   "component": "Wholesale direct fuel (incl. CfD and backwardation)",
+   "gbp": 773.98,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Capacity Market",
+   "gbp": 38.44,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Networks",
+   "gbp": 417.34,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Policy costs",
+   "gbp": 96.39,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Operating costs",
+   "gbp": 203.94,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Debt-related costs",
+   "gbp": 51.79,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Industry charges",
+   "gbp": 35.29,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Smart meter net cost change",
+   "gbp": -6.93,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "EBIT",
+   "gbp": 45.72,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Headroom",
+   "gbp": 18.13,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "VAT (gas only; electricity 0%)",
+   "gbp": 40.97,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Levelisation allowance (approx.)",
+   "gbp": 8,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false,
+   "approx": true
+  },
+  {
+   "component": "Headline cap (total)",
+   "gbp": 1723,
+   "period": "Oct-Dec 2026 (revised TDCV)",
+   "basis": "Ofgem headline cap, Direct Debit",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf",
+   "is_total": true
+  },
+  {
+   "component": "Wholesale direct fuel (incl. CfD and backwardation)",
+   "gbp": 1177.65,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Capacity Market",
+   "gbp": 38.44,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Networks",
+   "gbp": 417.34,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Policy costs",
+   "gbp": 96.39,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Operating costs",
+   "gbp": 203.94,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Debt-related costs",
+   "gbp": 65.0,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Industry charges",
+   "gbp": 35.29,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Smart meter net cost change",
+   "gbp": -6.93,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "EBIT",
+   "gbp": 51.75,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "Headroom",
+   "gbp": 24.33,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false
+  },
+  {
+   "component": "VAT (gas only; electricity 0%)",
+   "gbp": 54.49,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": true
+  },
+  {
+   "component": "Levelisation allowance (approx.)",
+   "gbp": 8,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem default tariff cap model, GB average, Direct Debit dual fuel, annual £, 2,500 kWh elec / 9,500 kWh gas",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "is_levy_or_tax": false,
+   "approx": true
+  },
+  {
+   "component": "Headline cap (total)",
+   "gbp": 2166,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "basis": "Ofgem headline cap, Direct Debit",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf",
+   "is_total": true
+  },
+  {
+   "component": "Wholesale",
+   "gbp": 690,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Networks",
+   "gbp": 397,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Operating",
+   "gbp": 279,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Policy costs",
+   "gbp": 236,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "EBIT",
+   "gbp": 44,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Headroom",
+   "gbp": 18,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Levelisation",
+   "gbp": 10,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "VAT",
+   "gbp": 84,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Headline cap (total)",
+   "gbp": 1758,
+   "period": "Jan-Mar 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf",
+   "is_total": true
+  },
+  {
+   "component": "Wholesale",
+   "gbp": 652,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Networks",
+   "gbp": 463,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Operating",
+   "gbp": 274,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Policy costs",
+   "gbp": 106,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "EBIT",
+   "gbp": 42,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Headroom",
+   "gbp": 16,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Levelisation",
+   "gbp": 9,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "VAT",
+   "gbp": 78,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf"
+  },
+  {
+   "component": "Headline cap (total)",
+   "gbp": 1641,
+   "period": "Apr-Jun 2026 (old TDCV)",
+   "basis": "Ofgem summary of changes, old TDCV",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-02/Summary-of-changes-to-energy-price-cap-1-April-to-30-June-2026.pdf",
+   "is_total": true
+  },
+  {
+   "component": "Policy costs: Renewables Obligation",
+   "gbp": 20.5,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: Feed-in Tariffs",
+   "gbp": 20.1,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: Warm Home Discount (elec + gas)",
+   "gbp": 36.5,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: Nuclear RAB (Sizewell C)",
+   "gbp": 11.6,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: Network Charging Compensation",
+   "gbp": 2.6,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: AAHEDC",
+   "gbp": 1.2,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "Policy costs: Green Gas Levy",
+   "gbp": 3.8,
+   "period": "Jan-Mar 2027 (revised TDCV)",
+   "approx": true,
+   "basis": "derived: Ofgem sheet '3d PC' unit rates x typical consumption; sums to ~£96 (Ofgem £96.39)",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "CfD allowance inside wholesale (Eastern region, single-rate electricity)",
+   "gbp": 33.24,
+   "period": "Jan-Mar 2026",
+   "basis": "Ofgem cap model notes; per customer per year; regional, not GB average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "CfD allowance inside wholesale (Eastern region, single-rate electricity)",
+   "gbp": 39.56,
+   "period": "Apr-Jun 2026",
+   "basis": "Ofgem cap model notes; per customer per year; regional, not GB average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "CfD allowance inside wholesale (Eastern region, single-rate electricity)",
+   "gbp": 26.61,
+   "period": "Jul-Sep 2026",
+   "basis": "Ofgem cap model notes; per customer per year; regional, not GB average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "CfD allowance inside wholesale (Eastern region, single-rate electricity)",
+   "gbp": 17.33,
+   "period": "Oct-Dec 2026",
+   "basis": "Ofgem cap model notes; per customer per year; regional, not GB average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  },
+  {
+   "component": "CfD allowance inside wholesale (Eastern region, single-rate electricity)",
+   "gbp": 7.54,
+   "period": "Jan-Mar 2027",
+   "basis": "Ofgem cap model notes; per customer per year; regional, not GB average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/default-tariff-cap-level.xlsx"
+  }
+ ],
+ "fiscal_drag": [
+  {
+   "year": "2022-23",
+   "bn": -4.1,
+   "income_tax_existing_bn": 3.0,
+   "employer_nics_existing_bn": 0.0,
+   "employee_nics_existing_bn": -7.1,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "outturn_estimate"
+  },
+  {
+   "year": "2023-24",
+   "bn": 11.4,
+   "income_tax_existing_bn": 13.8,
+   "employer_nics_existing_bn": 3.5,
+   "employee_nics_existing_bn": -5.9,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "outturn_estimate"
+  },
+  {
+   "year": "2024-25",
+   "bn": 27.2,
+   "income_tax_existing_bn": 24.4,
+   "employer_nics_existing_bn": 6.2,
+   "employee_nics_existing_bn": -3.4,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "outturn_estimate"
+  },
+  {
+   "year": "2025-26",
+   "bn": 32.7,
+   "income_tax_existing_bn": 28.4,
+   "employer_nics_existing_bn": 7.0,
+   "employee_nics_existing_bn": -2.8,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "outturn_estimate"
+  },
+  {
+   "year": "2026-27",
+   "bn": 42.6,
+   "income_tax_existing_bn": 35.2,
+   "employer_nics_existing_bn": 8.7,
+   "employee_nics_existing_bn": -1.3,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "forecast"
+  },
+  {
+   "year": "2027-28",
+   "bn": 49.2,
+   "income_tax_existing_bn": 39.8,
+   "employer_nics_existing_bn": 9.8,
+   "employee_nics_existing_bn": -0.5,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "status": "forecast"
+  },
+  {
+   "year": "2028-29",
+   "bn": 54.3,
+   "income_tax_existing_bn": 41.5,
+   "employer_nics_existing_bn": 9.9,
+   "employee_nics_existing_bn": -0.5,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "nov2025_extension_bn": 3.5,
+   "status": "forecast"
+  },
+  {
+   "year": "2029-30",
+   "bn": 60.3,
+   "income_tax_existing_bn": 42.6,
+   "employer_nics_existing_bn": 10.2,
+   "employee_nics_existing_bn": -0.5,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "nov2025_extension_bn": 8.0,
+   "status": "forecast"
+  },
+  {
+   "year": "2030-31",
+   "bn": 66.6,
+   "income_tax_existing_bn": 43.9,
+   "employer_nics_existing_bn": 10.5,
+   "employee_nics_existing_bn": -0.6,
+   "basis": "OBR Nov-2025 EFO Box 3.3 Table A: total yield of personal tax threshold freezes vs indexation (latest published total; not updated in Mar-26 or Oct-26 EFO)",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/",
+   "nov2025_extension_bn": 12.7,
+   "status": "forecast"
+  }
+ ],
+ "rates_table": [
+  {
+   "tax": "Income tax thresholds (PA / higher / additional)",
+   "source": "https://www.gov.uk/government/publications/budget-2025-overview-of-tax-legislation-and-rates-ootlar/budget-2025-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "£12,570 / £50,270 / £125,140",
+   "rate_2026_27": "£12,570 / £50,270 / £125,140",
+   "future_change": "Frozen to 2030-31 (until April 2031)"
+  },
+  {
+   "tax": "Income tax main rates (rUK)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "20% / 40% / 45%",
+   "rate_2026_27": "20% / 40% / 45%"
+  },
+  {
+   "tax": "Scottish income tax (non-savings, non-dividend)",
+   "source": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/devolved-aspects-of-income-tax/",
+   "rate_2026_27": "19/20/21/42/45/48%"
+  },
+  {
+   "tax": "Savings income rates",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "20/40/45%",
+   "rate_2026_27": "20/40/45%",
+   "future_change": "24/44/49% from 6 Apr 2027 (Budget 2025 set 22/42/47; Budget 2026 adds 2pp)"
+  },
+  {
+   "tax": "Property income rates (England, Wales, NI)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "Main rates",
+   "rate_2026_27": "Main rates",
+   "future_change": "24/44/49% from 6 Apr 2027"
+  },
+  {
+   "tax": "Dividend rates",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "8.75 / 33.75 / 39.35%",
+   "rate_2026_27": "10.75 / 35.75 / 39.35%",
+   "future_change": "No change announced for 2027-28"
+  },
+  {
+   "tax": "Employee Class 1 NICs",
+   "source": "https://www.gov.uk/self-employed-national-insurance-rates",
+   "rate_2025_26": "8% / 2%",
+   "rate_2026_27": "8% / 2%",
+   "future_change": "Thresholds held to 2030-31"
+  },
+  {
+   "tax": "Class 4 NICs (self-employed)",
+   "source": "https://www.gov.uk/self-employed-national-insurance-rates",
+   "rate_2026_27": "6% / 2%"
+  },
+  {
+   "tax": "Employer NICs",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "15% above £96/wk (£5,000/yr)",
+   "rate_2026_27": "15% above £96/wk",
+   "future_change": "Unchanged 2027-28"
+  },
+  {
+   "tax": "ISA limit (incl. cash)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "£20,000",
+   "rate_2026_27": "£20,000",
+   "future_change": "£12k cash cap from Apr 2027 cancelled at Budget 2026"
+  },
+  {
+   "tax": "Plan 2 student loan threshold",
+   "source": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
+   "rate_2026_27": "£29,385 (9% above)",
+   "future_change": "Frozen at £29,385 for 3 years from Apr 2027"
+  },
+  {
+   "tax": "IHT nil-rate band / residence NRB",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£325,000 / £175,000",
+   "rate_2026_27": "£325,000 / £175,000",
+   "future_change": "Fixed to 5 Apr 2031"
+  },
+  {
+   "tax": "IHT 100% APR + BPR allowance",
+   "source": "https://www.gov.uk/guidance/agricultural-relief-on-inheritance-tax",
+   "rate_2025_26": "Unlimited 100% relief",
+   "rate_2026_27": "£2.5m combined (50% above), from 6 Apr 2026"
+  },
+  {
+   "tax": "Pension salary sacrifice NICs cap",
+   "source": "https://www.gov.uk/government/publications/budget-2025-overview-of-tax-legislation-and-rates-ootlar/budget-2025-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "None",
+   "rate_2026_27": "None",
+   "future_change": "£2,000/yr cap from 6 Apr 2029"
+  },
+  {
+   "tax": "High Value Council Tax Surcharge (England)",
+   "source": "https://www.gov.uk/government/publications/high-value-council-tax-surcharge-on-residential-properties/additional-council-tax-charge-on-high-value-properties",
+   "future_change": "£2,500 / £3,500 / £5,000 / £7,500 a year on £2m+ homes from 1 Apr 2028"
+  },
+  {
+   "tax": "VAT standard / reduced",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "20% / 5%",
+   "rate_2026_27": "20% / 5%"
+  },
+  {
+   "tax": "VAT on domestic electricity (GB)",
+   "source": "https://www.gov.uk/guidance/vat-on-fuel-and-power-notice-70119",
+   "rate_2025_26": "5%",
+   "rate_2026_27": "0% from 1 Oct 2026 (NI 5%; gas 5%)",
+   "future_change": "0% to 30 Jun 2027, then 5%"
+  },
+  {
+   "tax": "VAT on energy-saving materials",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "0%",
+   "rate_2026_27": "0%",
+   "future_change": "Reverts to 5% from 1 Apr 2027"
+  },
+  {
+   "tax": "Insurance Premium Tax",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "12% / 20%",
+   "rate_2026_27": "12% / 20%",
+   "future_change": "Unchanged 2027-28"
+  },
+  {
+   "tax": "Fuel duty, petrol and diesel (per litre)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "52.95p",
+   "rate_2026_27": "52.95p (cut extended to 30 Jun 2027)",
+   "future_change": "60.59p from 1 Jul 2027 (57.95p + RPI)"
+  },
+  {
+   "tax": "Red diesel (per litre)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "10.18p",
+   "rate_2026_27": "6.48p from 15 Jun 2026",
+   "future_change": "11.65p from 1 Jul 2027"
+  },
+  {
+   "tax": "VED standard rate (post-2017 cars)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£195",
+   "rate_2026_27": "£200",
+   "future_change": "£210 (2027-28)"
+  },
+  {
+   "tax": "VED first-year, 0g/km / over 255g/km",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£10 / £5,490",
+   "rate_2026_27": "£10 / £5,690",
+   "future_change": "£10 / £5,950 (2027-28)"
+  },
+  {
+   "tax": "VED Expensive Car Supplement",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2026_27": "£440 (year inferred)",
+   "future_change": "£460 (inferred 2027-28)"
+  },
+  {
+   "tax": "eVED (EV mileage charge)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "future_change": "3p/mile BEV, 1.5p/mile PHEV from Apr 2028"
+  },
+  {
+   "tax": "APD reduced (economy): Domestic / A / B / C",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£7 / £13 / £90 / £94",
+   "rate_2026_27": "£8 / £15 / £102 / £106",
+   "future_change": "2027-28: £8.26 / £15.49 / £105.33 / £109.46"
+  },
+  {
+   "tax": "APD standard (premium): Domestic / A / B / C",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£14 / £28 / £216 / £224",
+   "rate_2026_27": "£16 / £32 / £244 / £253",
+   "future_change": "2027-28: £16.52 / £33.04 / £251.95 / £261.25"
+  },
+  {
+   "tax": "APD higher (private jets): Domestic / A / B / C",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£84 / £84 / £647 / £673",
+   "rate_2026_27": "£142 / £142 / £1,097 / £1,141",
+   "future_change": "2027-28: £146.63 / £146.63 / £1,132.76 / £1,178.20; extended to jets of 5.7t+"
+  },
+  {
+   "tax": "Soft Drinks Industry Levy (per 10 litres)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£1.94 / £2.59",
+   "rate_2026_27": "£2.08 / £2.78",
+   "future_change": "£2.25 / £3.01 from 1 Apr 2027; 4.5g threshold and milk drinks from 1 Jan 2028"
+  },
+  {
+   "tax": "Plastic Packaging Tax (per tonne)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£223.69",
+   "rate_2026_27": "£228.82",
+   "future_change": "£236.56 from 1 Apr 2027"
+  },
+  {
+   "tax": "Aggregates Levy (per tonne)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£2.08",
+   "rate_2026_27": "£2.16",
+   "future_change": "£2.26 from 1 Apr 2027"
+  },
+  {
+   "tax": "Landfill Tax standard / lower (per tonne)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£126.15 / £4.05",
+   "rate_2026_27": "£130.75 / £8.65",
+   "future_change": "£136.70 / £14.60 from 1 Apr 2027"
+  },
+  {
+   "tax": "Climate Change Levy electricity / gas (per kWh)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2026_27": "£0.00801 / £0.00801",
+   "future_change": "£0.00827 / £0.00827 from 1 Apr 2027; £0.00827 / £0.00853 from 1 Apr 2028"
+  },
+  {
+   "tax": "Alcohol duty: beer 3.5-8.5% (per litre of alcohol)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£21.78",
+   "rate_2026_27": "£22.58 (from 1 Feb 2026)",
+   "future_change": "£23.61 from 1 Feb 2027"
+  },
+  {
+   "tax": "Alcohol duty: draught 3.5-8.5%",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£18.76",
+   "rate_2026_27": "£19.45",
+   "future_change": "£20.34 from 1 Feb 2027"
+  },
+  {
+   "tax": "Alcohol duty: wine/other 8.5-22%",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£29.54",
+   "rate_2026_27": "£30.62",
+   "future_change": "£32.01 from 1 Feb 2027"
+  },
+  {
+   "tax": "Alcohol duty: spirits over 22%",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "£32.79",
+   "rate_2026_27": "£33.99",
+   "future_change": "£35.54 from 1 Feb 2027"
+  },
+  {
+   "tax": "Cigarettes",
+   "source": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates",
+   "rate_2025_26": "16.5% of retail price + £353.50/1,000 (min £471.93)",
+   "rate_2026_27": "16.5% + £394.09/1,000 (min £518.75), from 1 Oct 2026"
+  },
+  {
+   "tax": "Hand-rolling tobacco (per kg)",
+   "source": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates",
+   "rate_2025_26": "£503.80",
+   "rate_2026_27": "£574.30 (from 1 Oct 2026)"
+  },
+  {
+   "tax": "Vaping Products Duty",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2026_27": "£2.20 per 10ml from 1 Oct 2026"
+  },
+  {
+   "tax": "Remote Gaming Duty",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "21%",
+   "rate_2026_27": "40% (from 1 Apr 2026)"
+  },
+  {
+   "tax": "General Betting Duty",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "15%",
+   "rate_2026_27": "15%",
+   "future_change": "25% on remote bets (not UK horse racing) from 1 Apr 2027"
+  },
+  {
+   "tax": "Machine Games Duty",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar",
+   "rate_2025_26": "5 / 20 / 25%",
+   "rate_2026_27": "5 / 20 / 25%",
+   "future_change": "From 1 Apr 2027 the 25% rate covers stakes over £1 or prizes over £100"
+  },
+  {
+   "tax": "Bingo Duty",
+   "source": "https://www.gov.uk/government/publications/budget-2025-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "10%",
+   "rate_2026_27": "Abolished from 1 Apr 2026"
+  },
+  {
+   "tax": "Electricity Generator Levy",
+   "source": "https://www.legislation.gov.uk/ukpga/2026/26/enacted",
+   "rate_2025_26": "45%",
+   "rate_2026_27": "55% from 1 Jul 2026",
+   "future_change": "55% to 31 Mar 2028; extension past 2028 announced"
+  },
+  {
+   "tax": "Energy Profits Levy",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "38%",
+   "rate_2026_27": "38%",
+   "future_change": "38% to 31 Mar 2030, then permanent 35% Oil and Gas Revenue Levy"
+  },
+  {
+   "tax": "Bank surcharge",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2025_26": "3%",
+   "rate_2026_27": "3% to 31 Dec 2026",
+   "future_change": "6% from 1 Jan 2027 to 31 Mar 2028, then 3%"
+  },
+  {
+   "tax": "Business rates multipliers (England)",
+   "source": "https://www.gov.uk/government/publications/22026-notification-of-non-domestic-rating-multipliers-for-202627/22026-notification-of-non-domestic-rating-multipliers-for-202627",
+   "rate_2025_26": "Standard 55.5p / small 49.9p",
+   "rate_2026_27": "Standard 48.0p / small 43.2p / RHL 43.0p / small RHL 38.2p / high-value 50.8p",
+   "future_change": "2027-28: 49.7 / 44.7 / 44.5 / 39.5 / 52.5p"
+  },
+  {
+   "tax": "TV licence (colour)",
+   "source": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
+   "rate_2025_26": "£174.50",
+   "rate_2026_27": "£180 (from 1 Apr 2026)",
+   "future_change": "Rises with CPI in April 2027 (final year of current settlement)"
+  },
+  {
+   "tax": "ATED (£500k-£1m band)",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "rate_2026_27": "£4,600",
+   "future_change": "£4,750 from 1 Apr 2027"
+  },
+  {
+   "tax": "SDLT residential (England & NI)",
+   "source": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "rate_2026_27": "0% to £125k; 2% to £250k; 5% to £925k; 10% to £1.5m; 12% above; +5pp additional dwellings; +2pp non-resident"
+  },
+  {
+   "tax": "Economic Crime Levy",
+   "source": "https://www.gov.uk/guidance/pay-your-economic-crime-levy",
+   "rate_2026_27": "£0 / £10k / £36k / £500k / £1m by UK revenue band"
+  }
+ ],
+ "hidden_items_inventory": [
+  {
+   "name": "Income tax (rUK)",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "20/40/45%; PA £12,570, HRT £50,270, ART £125,140 frozen to Apr 2031",
+   "revenue_bn": 329.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "legal_payer": "individual"
+  },
+  {
+   "name": "Scottish income tax",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "19/20/21/42/45/48%",
+   "revenue_bn": 18.6,
+   "revenue_year": "2024-25",
+   "status": "in_force",
+   "basis": "HMRC outturn (NSND income)",
+   "source": "https://www.gov.uk/government/statistics/scottish-income-tax-outturn-statistics-2024-to-2025/scottish-income-tax-outturn-statistics-2024-to-2025"
+  },
+  {
+   "name": "Welsh rates of income tax",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "10p per band (aligned with England)",
+   "revenue_bn": 3.3,
+   "revenue_year": "2024-25",
+   "status": "in_force",
+   "basis": "HMRC outturn",
+   "source": "https://www.gov.uk/government/statistics/welsh-income-tax-outturn-statistics-2024-to-2025/welsh-income-tax-outturn-statistics-2024-to-2025"
+  },
+  {
+   "name": "Employee Class 1 NICs",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "8% / 2%",
+   "revenue_bn": 49.4,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods"
+  },
+  {
+   "name": "Class 2 and 4 NICs (self-employed)",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "Class 4 6% / 2%; Class 2 treated as paid at profits >= £7,105, voluntary £3.65/wk below",
+   "revenue_bn": 2.62,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/self-employed-national-insurance-rates"
+  },
+  {
+   "name": "Class 3 NICs (voluntary)",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "£18.40/wk",
+   "status": "in_force",
+   "source": "https://www.gov.uk/voluntary-national-insurance-contributions/rates"
+  },
+  {
+   "name": "Capital gains tax",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "revenue_bn": 24.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Dividend tax",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "10.75 / 35.75 / 39.35%",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "note": "revenue inside income tax line"
+  },
+  {
+   "name": "Savings and property income rate rise (+4pp vs today)",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "20/40/45% now; 24/44/49% from 6 Apr 2027",
+   "status": "announced",
+   "basis": "Red Book costing +£555m savings, +£575m property in 2028-29 for the Budget 2026 +2pp",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar"
+  },
+  {
+   "name": "Trust income tax",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "45% (39.35% dividends) above £500",
+   "status": "in_force",
+   "source": "https://www.gov.uk/trusts-taxes"
+  },
+  {
+   "name": "Inheritance tax",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "rate_2026_27": "40%; NRB £325k and RNRB £175k frozen to 5 Apr 2031",
+   "revenue_bn": 8.5,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "IHT: 100% APR/BPR capped at £2.5m",
+   "category": "property_wealth",
+   "visibility": "invisible",
+   "rate_2026_27": "£2.5m combined at 100%, 50% above (from 6 Apr 2026)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/guidance/agricultural-relief-on-inheritance-tax"
+  },
+  {
+   "name": "IHT: unused pensions brought into estates",
+   "category": "property_wealth",
+   "visibility": "invisible",
+   "rate_2026_27": "deaths from April 2027 (date per secondary sources)",
+   "status": "announced",
+   "basis": "OBR: pension and APR/BPR reforms supply ~1/6 of IHT by end of forecast",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Personal tax threshold freezes (fiscal drag)",
+   "category": "household_direct",
+   "visibility": "invisible",
+   "rate_2026_27": "PA, HRT, NICs thresholds frozen to Apr 2031",
+   "revenue_bn": 42.6,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "OBR Nov-2025 EFO Box 3.3; rises to 66.6 in 2030-31",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-november-2025/"
+  },
+  {
+   "name": "£100k personal allowance taper",
+   "category": "household_direct",
+   "visibility": "invisible",
+   "rate_2026_27": "60% income tax (62% with 2% NIC) marginal rate £100,000-£125,140; threshold frozen since 2010",
+   "status": "in_force",
+   "source": "https://www.rathbones.com/en-gb/wealth-management/media-centre/news-and-comment/100k-tax-trap-to-hit-2m-taxpayers"
+  },
+  {
+   "name": "High Income Child Benefit Charge",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "1% of Child Benefit per £200 over £60,000; fully withdrawn at £80,000",
+   "status": "in_force",
+   "source": "https://www.taxfly.co.uk/guides/high-income-child-benefit-charge-2026"
+  },
+  {
+   "name": "Plan 2 student loan repayments",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "9% above £29,385; frozen 3 years from Apr 2027",
+   "revenue_bn": 5.0,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC ARA: all student loan recoveries (not a tax)",
+   "source": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
+   "source2": "https://assets.publishing.service.gov.uk/media/6a4f66c406e7256c331df8a2/HMRC_annual_report_and_accounts_2025_to_2026.pdf"
+  },
+  {
+   "name": "Pension salary-sacrifice NICs cap",
+   "category": "household_direct",
+   "visibility": "invisible",
+   "rate_2026_27": "NICs on sacrificed pension contributions above £2,000/yr from 6 Apr 2029",
+   "revenue_bn": 4.7,
+   "revenue_year": "2029-30",
+   "status": "announced",
+   "basis": "reported OBR costing (secondary)",
+   "source": "https://moneyweek.com/economy/budget/autumn-budget-2025-announcements"
+  },
+  {
+   "name": "Council tax (England, Scotland, Wales)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Average Band D England £2,392 (+4.9%)",
+   "revenue_bn": 50.4,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "source2": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027"
+  },
+  {
+   "name": "Council tax long-term empty homes premium",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Up to +100% (1-5 yrs), +200% (5-10), +300% (10+); 170,000 dwellings charged in 2026",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/long-term-empty-homes-and-second-homes-council-tax-premiums-and-exceptions/guidance-on-the-implementation-of-the-council-tax-premiums-on-long-term-empty-homes-and-second-homes",
+   "source2": "https://www.gov.uk/government/statistics/council-taxbase-2026-in-england/local-authority-council-taxbase-in-england-2026"
+  },
+  {
+   "name": "Council tax second homes premium",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Up to +100% (from Apr 2025); 176,000 dwellings charged in 2026",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/long-term-empty-homes-and-second-homes-council-tax-premiums-and-exceptions/guidance-on-the-implementation-of-the-council-tax-premiums-on-long-term-empty-homes-and-second-homes",
+   "source2": "https://www.gov.uk/government/statistics/council-taxbase-2026-in-england/local-authority-council-taxbase-in-england-2026"
+  },
+  {
+   "name": "High Value Council Tax Surcharge ('mansion tax')",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "£2,500-£7,500 a year on £2m+ homes, England, from 1 Apr 2028",
+   "status": "announced",
+   "source": "https://www.gov.uk/government/publications/high-value-council-tax-surcharge-on-residential-properties/additional-council-tax-charge-on-high-value-properties"
+  },
+  {
+   "name": "Northern Ireland domestic rates (regional + district)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Regional 0.5559p per £ of capital value plus district rate",
+   "revenue_bn": 0.9,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "DoF NI forecast, regional rate all classes (domestic + non-domestic)",
+   "source": "https://www.legislation.gov.uk/nisr/2026/19/made",
+   "source2": "https://www.finance-ni.gov.uk/news/executive-agrees-regional-rate-202627"
+  },
+  {
+   "name": "Stamp Duty Land Tax (England & NI)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "0/2/5/10/12%; +5pp additional dwellings; +2pp non-residents",
+   "revenue_bn": 15.16,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+   "source2": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods"
+  },
+  {
+   "name": "Land and Buildings Transaction Tax (Scotland)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Nil band £145,000; 2% to 12% above £750,000",
+   "revenue_bn": 0.952,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Scottish Government, provisional",
+   "source": "https://www.gov.scot/publications/fiscal-framework-outturn-report-2026/pages/4/",
+   "source2": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/devolved-property-taxes/"
+  },
+  {
+   "name": "Land Transaction Tax (Wales)",
+   "category": "property_wealth",
+   "visibility": "visible",
+   "rate_2026_27": "Nil band £225,000; 6% to 12% above £1.5m",
+   "status": "in_force",
+   "source": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/devolved-property-taxes/"
+  },
+  {
+   "name": "Annual Tax on Enveloped Dwellings",
+   "category": "property_wealth",
+   "visibility": "invisible",
+   "rate_2026_27": "£4,600 to £303,450 a year (2026-27)",
+   "revenue_bn": 0.139,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-the-basics"
+  },
+  {
+   "name": "Residential Property Developer Tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "revenue_bn": 0.089,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods"
+  },
+  {
+   "name": "Building Safety Levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "Per m2 of new residential floorspace set by council (e.g. £12.70 to £100.35); from 1 Oct 2026",
+   "status": "in_force",
+   "source": "https://www.ashford.gov.uk/news/latest-news/building-safety-levy-what-developers-need-to-know/"
+  },
+  {
+   "name": "Community Infrastructure Levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "£/m2 set locally",
+   "revenue_bn": 1.03,
+   "revenue_year": "2018-19",
+   "status": "in_force",
+   "basis": "MHCLG (CIL by LPAs £0.83bn + Mayor of London £0.2bn); S106 total £7.0bn agreed",
+   "source": "https://assets.publishing.service.gov.uk/media/5f2adbdae90e0732dbca7a6b/The_Value_and_Incidence_of_Developer_Contributions_in_England_201819.pdf"
+  },
+  {
+   "name": "VAT",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "20% / 5% / 0%",
+   "revenue_bn": 180.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "cash_bn": 179.9,
+   "accrued_bn": 186.9
+  },
+  {
+   "name": "Import VAT (non-postponed)",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "20% of duty-inclusive value",
+   "revenue_bn": 9.0,
+   "revenue_year": "2024-25",
+   "status": "in_force",
+   "basis": "HMRC VAT statistics; lower bound (postponed accounting excluded)",
+   "source": "https://www.gov.uk/government/statistics/value-added-tax-vat-annual-statistics/annual-uk-vat-statistics-2023-to-2024-commentary"
+  },
+  {
+   "name": "VAT on domestic electricity: temporary zero rate (relief)",
+   "category": "consumption_indirect",
+   "visibility": "visible",
+   "rate_2026_27": "0% in GB 1 Oct 2026 to 30 Jun 2027 (NI 5%, gas 5%)",
+   "status": "in_force",
+   "basis": "OBR cost £0.7bn 2026-27, £0.3bn 2027-28",
+   "source": "https://www.gov.uk/guidance/vat-on-fuel-and-power-notice-70119",
+   "cost_bn": 0.7,
+   "cost_year": "2026-27"
+  },
+  {
+   "name": "VAT on private school fees",
+   "category": "consumption_indirect",
+   "visibility": "visible",
+   "rate_2026_27": "20% since 1 Jan 2025",
+   "revenue_bn": 1.51,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Autumn Budget 2024 costing (forecast)",
+   "source": "https://commonslibrary.parliament.uk/research-briefings/cbp-10125/"
+  },
+  {
+   "name": "VAT on public/workplace EV charging",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "20% (confirmed from 1 Nov 2026)",
+   "status": "in_force",
+   "source": "https://www.carbonbrief.org/uk-budget-2026-key-climate-and-energy-announcements"
+  },
+  {
+   "name": "Customs duties",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "UK Global Tariff, varies",
+   "revenue_bn": 4.97,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods"
+  },
+  {
+   "name": "Fuel duty",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "52.95p/litre (60.59p from 1 Jul 2027)",
+   "revenue_bn": 24.6,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Alcohol duty",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "Per litre of alcohol, e.g. beer £22.58, wine 8.5-22% £30.62, spirits £33.99",
+   "revenue_bn": 12.4,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Tobacco duty",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "Cigarettes 16.5% + £394.09/1,000 (min £518.75); HRT £574.30/kg",
+   "revenue_bn": 7.5,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-tobacco-duty/excise-duty-tobacco-duty-rates"
+  },
+  {
+   "name": "Vaping Products Duty",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "£2.20 per 10ml (from 1 Oct 2026)",
+   "revenue_bn": 0.2,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "OBR forecast; £0.7bn by 2031-32",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Soft Drinks Industry Levy",
+   "category": "consumption_indirect",
+   "visibility": "embedded",
+   "rate_2026_27": "£2.08 / £2.78 per 10 litres",
+   "revenue_bn": 0.354,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Insurance Premium Tax",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "12% standard / 20% higher",
+   "revenue_bn": 9.0,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances",
+   "cash_bn": 9.037,
+   "accrued_bn": 9.1
+  },
+  {
+   "name": "Air Passenger Duty",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "£8 to £1,141 per departing passenger",
+   "revenue_bn": 4.6,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Scottish Air Departure Tax",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "Replaces APD in Scotland from 1 Apr 2027; rates set by Scottish Government",
+   "status": "announced",
+   "source": "https://revenue.scot/taxes/air-departure-tax"
+  },
+  {
+   "name": "Vehicle Excise Duty",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "£200 standard; first year £10-£5,690",
+   "revenue_bn": 8.9,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "VED Expensive Car Supplement",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "£440 a year, years 2-6, cars listed over £40,000 (£50,000 for EVs)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "eVED pay-per-mile charge for EVs",
+   "category": "household_direct",
+   "visibility": "visible",
+   "rate_2026_27": "3p/mile BEV, 1.5p/mile PHEV from Apr 2028",
+   "status": "announced",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar"
+  },
+  {
+   "name": "Company car benefit-in-kind",
+   "category": "household_direct",
+   "visibility": "partly_visible",
+   "rate_2026_27": "BEV 4% of list price (2026-27), rising to 9% by 2029-30",
+   "status": "in_force",
+   "source": "https://www.electriccarscheme.com/blog/company-car-scheme-2026-electric-hybrid-bik-tax-guide"
+  },
+  {
+   "name": "Remote Gaming Duty",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "40% of gross gambling yield",
+   "revenue_bn": 3.831,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, all betting and gaming duties",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "General Betting Duty",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "15% (25% on remote bets from 1 Apr 2027)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Machine Games Duty",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "5 / 20 / 25%",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/budget-2026-overview-of-tax-legislation-and-rates-ootlar"
+  },
+  {
+   "name": "Lottery Duty",
+   "category": "consumption_indirect",
+   "visibility": "invisible",
+   "rate_2026_27": "12% of ticket sales",
+   "revenue_bn": 0.952,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Gambling Commission, provisional",
+   "source": "https://www.gamblingcommission.gov.uk/statistics-and-research/publication/funds-raised-for-good-causes-q4-2025-to-2026-official-statistics"
+  },
+  {
+   "name": "National Lottery good-causes share",
+   "category": "levy_fee",
+   "visibility": "invisible",
+   "rate_2026_27": "~21% of ticket sales",
+   "revenue_bn": 1.713,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Statutory gambling levy",
+   "category": "levy_fee",
+   "visibility": "invisible",
+   "rate_2026_27": "0.1% to 1.1% of gross gambling yield",
+   "revenue_bn": 0.12,
+   "revenue_year": "first year (2025-26)",
+   "status": "in_force",
+   "basis": "DCMS: 'just under £120 million'",
+   "source": "https://www.gov.uk/government/publications/statutory-gambling-levy"
+  },
+  {
+   "name": "Plastic Packaging Tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£228.82 per tonne",
+   "revenue_bn": 0.256,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Packaging Extended Producer Responsibility fees",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "Material-based fees (modulated +20% / -7.5%)",
+   "revenue_bn": 1.56,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "PackUK forecast fee recovery",
+   "source": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging/extended-producer-responsibility-for-packaging-confirmed-fees-2026-to-2027"
+  },
+  {
+   "name": "Deposit Return Scheme",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "20p refundable deposit from 1 Oct 2027",
+   "status": "announced",
+   "source": "https://www.beveragedaily.com/Article/2026/10/30/deposit-return-scheme-what-drinks-businesses-should-know/"
+  },
+  {
+   "name": "Landfill Tax (England & NI)",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£130.75 / £8.65 per tonne",
+   "revenue_bn": 0.623,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Scottish Landfill Tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£130.75 / £8.65 per tonne",
+   "revenue_bn": 0.056,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Revenue Scotland",
+   "source": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/devolved-landfill-taxes/"
+  },
+  {
+   "name": "Welsh Landfill Disposals Tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£130.75 / £8.65; unauthorised £196.15 per tonne",
+   "revenue_bn": 0.0317,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Welsh Government statistics",
+   "source": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/devolved-landfill-taxes/"
+  },
+  {
+   "name": "Aggregates Levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£2.16 per tonne (devolved in Scotland from Apr 2026)",
+   "revenue_bn": 0.369,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Climate Change Levy (incl. Carbon Price Support)",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£0.00801/kWh electricity and gas",
+   "revenue_bn": 1.79,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/guidance/climate-change-levy-rates"
+  },
+  {
+   "name": "Carbon Price Support",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£0.00331/kWh gas (to 31 Mar 2028); abolition from Apr 2028 announced",
+   "status": "in_force",
+   "basis": "revenue inside CCL line",
+   "source": "https://www.gov.uk/guidance/climate-change-levy-rates",
+   "source2": "https://assets.publishing.service.gov.uk/media/6ae4a7a9ec36e258a1998484/economic-and-fiscal-outlook-october-2026-web-accessible.pdf"
+  },
+  {
+   "name": "UK Emissions Trading Scheme",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "Market carbon price",
+   "revenue_bn": 2.1,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "note": "DESNZ trust statement shows £2.787bn auction income on its own basis"
+  },
+  {
+   "name": "UK Carbon Border Adjustment Mechanism",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "Quarterly ETS-linked rates from 1 Jan 2027",
+   "status": "announced",
+   "source": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam"
+  },
+  {
+   "name": "Environmental levies on energy bills (total)",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "~£96 policy costs + £38 Capacity Market on a typical household bill",
+   "revenue_bn": 13.7,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "forecast_2026_27_bn": 14.3
+  },
+  {
+   "name": "Renewables Obligation",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "Buy-out £69.34/ROC; 75% of domestic cost moved to Exchequer from Apr 2026; ~£20.5 per typical household (Jan-Mar 2027)",
+   "status": "in_force",
+   "basis": "per-scheme OBR figure not verified",
+   "source": "https://www.ofgem.gov.uk/data/renewables-obligation-buy-out-price-and-mutualisation-threshold-and-ceilings-2026-2027"
+  },
+  {
+   "name": "Contracts for Difference levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "Inside wholesale line; LCCC forecasts negative levy Oct 2026-Mar 2027 (-£0.665 and -£2.461/MWh)",
+   "revenue_bn": 3.2,
+   "revenue_year": "average over Nov-2025 EFO forecast",
+   "status": "in_force",
+   "basis": "OBR box, Nov-2025 vintage average",
+   "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/annex-2-wholesale-cost-allowance-methodology.xlsx",
+   "source2": "https://obr.uk/box/environmental-levies/"
+  },
+  {
+   "name": "Feed-in Tariffs levy",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "~£20.1 per typical household (Jan-Mar 2027)",
+   "revenue_bn": 1.844,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Capacity Market levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "£38.44 per typical household (inside wholesale line)",
+   "revenue_bn": 3.8,
+   "revenue_year": "average over Nov-2025 EFO forecast",
+   "status": "in_force",
+   "basis": "OBR box, Nov-2025 vintage average",
+   "source": "https://obr.uk/box/environmental-levies/"
+  },
+  {
+   "name": "Warm Home Discount levy",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "~£36.5 per typical household (elec + gas); funds £150 rebates",
+   "revenue_bn": 1.1,
+   "revenue_year": "average over Nov-2025 EFO forecast",
+   "status": "in_force",
+   "basis": "OBR box, Nov-2025 vintage average",
+   "source": "https://obr.uk/box/environmental-levies/"
+  },
+  {
+   "name": "Nuclear RAB levy (Sizewell C)",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "~£11.6 per typical household (Jan-Mar 2027)",
+   "revenue_bn": 0.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR box; £1.4bn in 2030-31",
+   "source": "https://obr.uk/box/environmental-levies/"
+  },
+  {
+   "name": "Green Gas Levy",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "rate_2026_27": "£3.82 per gas customer",
+   "revenue_bn": 0.2,
+   "revenue_year": "average over Nov-2025 EFO forecast",
+   "status": "in_force",
+   "basis": "OBR box, Nov-2025 vintage average",
+   "source": "https://obr.uk/box/environmental-levies/"
+  },
+  {
+   "name": "Electricity Generator Levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "55% from 1 Jul 2026 (was 45%)",
+   "revenue_bn": 0.6,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "OBR forecast (2025-26 cash £0.041bn)",
+   "source": "https://www.legislation.gov.uk/ukpga/2026/26/enacted"
+  },
+  {
+   "name": "Energy Profits Levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "38% to 31 Mar 2030",
+   "revenue_bn": 2.8,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Petroleum Revenue Tax",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "rate_2026_27": "0% since 2016; net repayments",
+   "revenue_bn": -0.443,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/oil-and-gas-revenues/"
+  },
+  {
+   "name": "EA water abstraction charges",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "Environment Agency charging scheme",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/water-resources-licences-when-and-how-you-are-charged"
+  },
+  {
+   "name": "Employer NICs",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "rate_2026_27": "15% above £5,000",
+   "revenue_bn": 143.9,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://assets.publishing.service.gov.uk/media/6af706889be17c68c69ca800/NS_Table.ods"
+  },
+  {
+   "name": "Apprenticeship levy",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "revenue_bn": 4.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Immigration Skills Charge",
+   "category": "levy_fee",
+   "visibility": "invisible",
+   "rate_2026_27": "£1,320 per worker per year (large/medium), £480 (small/charity)",
+   "revenue_bn": 0.594,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts",
+   "source2": "https://www.lewissilkin.com/insights/2025/10/17/immigration-skills-charge-due-to-rise-32-from-16-december-2025-102lqgo"
+  },
+  {
+   "name": "Business rates",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "England 38.2p to 50.8p in the £",
+   "revenue_bn": 33.6,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/22026-notification-of-non-domestic-rating-multipliers-for-202627/22026-notification-of-non-domestic-rating-multipliers-for-202627"
+  },
+  {
+   "name": "Corporation tax (incl. Pillar 2)",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "rate_2026_27": "25% main / 19% small; 15% global minimum via Pillar 2",
+   "revenue_bn": 98.3,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Diverted Profits Tax (replaced by UTPP in CT from 1 Jan 2026)",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "rate_2026_27": "Repealed for periods from 1 Jan 2026",
+   "revenue_bn": 0.604,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "HMRC cash, 2025-26",
+   "source": "https://www.gov.uk/government/publications/transfer-pricing-and-diverted-profits-tax-statistics-2024-to-2025/transfer-pricing-and-diverted-profits-tax-statistics-2024-to-2025"
+  },
+  {
+   "name": "Digital Services Tax",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "2% of UK-user revenues",
+   "revenue_bn": 0.9,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Bank levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "revenue_bn": 1.5,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "Bank surcharge",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "3% (6% from 1 Jan 2027 to 31 Mar 2028)",
+   "revenue_bn": 1.2,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://www.gov.uk/government/publications/budget-2026-overview-of-tax-legislation-and-rates-ootlar/annex-a-rates-and-allowances"
+  },
+  {
+   "name": "Bank of England levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.596,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Economic Crime Levy",
+   "category": "business_passthrough",
+   "visibility": "embedded",
+   "rate_2026_27": "£0 / £10k / £36k / £500k / £1m by UK revenue band",
+   "revenue_bn": 0.126,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.gov.uk/guidance/pay-your-economic-crime-levy"
+  },
+  {
+   "name": "FCA periodic fees",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "Annual funding requirement",
+   "revenue_bn": 0.789,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "FCA PS26/14 (via search summary)",
+   "source": "https://www.fca.org.uk/publications/policy-statements/ps26-14-fca-regulated-fees-and-levies-2026-27"
+  },
+  {
+   "name": "FSCS levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.247,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "FSCS (via search summary)",
+   "source": "https://www.fscs.org.uk/globalassets/industry-resources/publications/outlook/may-2026/fscs-outlook-may-2026.pdf"
+  },
+  {
+   "name": "Financial Ombudsman levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "rate_2026_27": "£86m levy plus £680 case fee",
+   "revenue_bn": 0.086,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "FOS budget (via search summary)",
+   "source": "https://www.financial-ombudsman.org.uk/files/324743/Plans-and-Budget-2026-27-v3.pdf"
+  },
+  {
+   "name": "Pension Protection Fund levy",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.038,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Stamp duty / SDRT on shares",
+   "category": "property_wealth",
+   "visibility": "partly_visible",
+   "rate_2026_27": "0.5%",
+   "revenue_bn": 4.7,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "OBR NA, 2025-26 outturn",
+   "source": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/"
+  },
+  {
+   "name": "VPAG branded-medicines clawback",
+   "category": "business_passthrough",
+   "visibility": "invisible",
+   "rate_2026_27": "14.5% + 1% (2026)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/publications/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2026/the-2024-voluntary-scheme-for-branded-medicines-pricing-access-and-growth-payment-percentage-for-2026"
+  },
+  {
+   "name": "Online Safety Act fees",
+   "category": "levy_fee",
+   "visibility": "invisible",
+   "rate_2026_27": "Tariff on platforms with qualifying worldwide revenue >= £250m (from 2026-27)",
+   "status": "in_force",
+   "source": "https://www.legislation.gov.uk/uksi/2025/1204/pdfs/uksiem_20251204_en_001.pdf"
+  },
+  {
+   "name": "Levy-funded bodies",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.616,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Land Registry fees (ONS: registration of title tax)",
+   "category": "levy_fee",
+   "visibility": "partly_visible",
+   "revenue_bn": 0.492,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Companies House fees (ONS: registration tax)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "revenue_bn": 0.252,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "British Transport Police charges",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.145,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "DVLA new car registration fees",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.129,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "Lighthouse dues",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.1,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "ATOL protection contribution",
+   "category": "levy_fee",
+   "visibility": "embedded",
+   "revenue_bn": 0.08,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS accrued, 2025-26",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts"
+  },
+  {
+   "name": "TV licence fee",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£180 colour, £60.50 black-and-white",
+   "revenue_bn": 3.879,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "Licence Fee Trust Statement net revenue; 23.3m licences; evasion 11.93% (~£525m)",
+   "source": "https://assets.publishing.service.gov.uk/media/6a578e479e63154454413739/Licence_Fee_Trust_Statement_Accessible.pdf",
+   "source2": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627"
+  },
+  {
+   "name": "Licence fee scope reform (official consultation)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "Green Paper reviews scope (names BBC online/Sounds) and 'differential rates for specific types of users'; excludes household tax, general taxation and streamer revenue levy as replacements",
+   "status": "proposed",
+   "source": "https://assets.publishing.service.gov.uk/media/6940360b5cc812f50aa4221c/E03454201_BBC_Charter_Review_2025_Accessible.pdf"
+  },
+  {
+   "name": "TV licence required for streaming-service subscribers (Netflix/Prime/Disney+ etc.)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "Reportedly full fee (£180 now) from 2028 at earliest; YouTube, TikTok, Instagram excluded; Netflix inclusion disputed",
+   "status": "reported",
+   "basis": "press reports of Times/Sunday Times, Nov 2026; DCMS: 'no final decisions'",
+   "source": "https://www.gbnews.com/news/netflix-forced-to-pay-180-bbc-licence-fee",
+   "modelled_revenue_bn": 1.6,
+   "modelled_year": "2032",
+   "modelled_basis": "Ampere Analysis upper bound with perfect enforcement (~£1bn at current evasion); not a government figure",
+   "source2": "https://www.broadbandtvnews.com/2026/11/23/extending-tv-licence-to-streaming-could-raise-1-6bn-for-bbc/",
+   "source3": "https://www.theregister.com/offbeat/2026/11/25/government-may-apply-tv-license-fee-to-streaming-services-to-fund-the-bbc/5311928"
+  },
+  {
+   "name": "£11/month broadband fee to fund BBC",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "Reported option, Sept 2026; conflicts with Green Paper exclusion of a new household tax",
+   "status": "reported",
+   "source": "https://www.ispreview.co.uk/index.php/2026/09/government-considers-11-monthly-uk-broadband-fee-to-fund-bbc-tv.html"
+  },
+  {
+   "name": "Immigration Health Surcharge",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£1,035 per adult per year",
+   "revenue_bn": 2.319,
+   "revenue_year": "2025-26",
+   "status": "in_force",
+   "basis": "ONS: within social contributions",
+   "source": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/appendixdpublicsectorcurrentreceipts",
+   "source2": "https://www.ein.org.uk/node/793744"
+  },
+  {
+   "name": "Home Office immigration and nationality fees",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "e.g. naturalisation £1,709 (+£130 ceremony); settlement ~£2,703 above cost",
+   "revenue_bn": 6.0,
+   "revenue_year": "2026-27",
+   "status": "in_force",
+   "basis": "OBR EFO para 4.49 (not counted in NA taxes)",
+   "source": "https://assets.publishing.service.gov.uk/media/6ae4a7a9ec36e258a1998484/economic-and-fiscal-outlook-october-2026-web-accessible.pdf",
+   "source2": "https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-immigration-fees-in-the-uk/"
+  },
+  {
+   "name": "Electronic Travel Authorisation",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£20 (from 8 Apr 2026)",
+   "status": "in_force",
+   "source": "https://homeofficemedia.blog.gov.uk/electronic-travel-authorisation-eta-factsheet-november-2025/"
+  },
+  {
+   "name": "NHS prescription charge (England)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£9.90 per item (frozen); PPC £114.50",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/news/chancellor-freezes-charges-to-keep-prescriptions-under-a-tenner"
+  },
+  {
+   "name": "Passport fee (adult online)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "~£102 (from 8 Apr 2026)",
+   "status": "in_force",
+   "source": "https://www.lewissilkin.com/insights/2026/03/19/uk-immigration-nationality-and-passport-fee-rises-from-8-april-2026-102mnez"
+  },
+  {
+   "name": "Court fees (e.g. divorce)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "Divorce £628 (from Jul 2026); enhanced above-cost fees",
+   "status": "in_force",
+   "source": "https://www.gov.uk/government/news/court-and-tribunal-fees-updates-from-july-2026"
+  },
+  {
+   "name": "MOT test (statutory maximum)",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£54.85 car (no VAT)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/getting-an-mot/mot-test-fees"
+  },
+  {
+   "name": "Dartford Crossing charge",
+   "category": "levy_fee",
+   "visibility": "visible",
+   "rate_2026_27": "£3.50 car (£2.80 pre-pay)",
+   "status": "in_force",
+   "source": "https://www.gov.uk/pay-dartford-crossing-charge"
+  },
+  {
+   "name": "Edinburgh visitor levy",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "5% of accommodation, first 5 nights (from 24 Jul 2026)",
+   "status": "in_force",
+   "source": "https://www.janetredlertravelandtourism.co.uk/news/edinburgh-visitor-levy-be-introduced-july-2026/"
+  },
+  {
+   "name": "Glasgow visitor levy",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "5%, no night cap (from 25 Jan 2027)",
+   "status": "announced",
+   "source": "https://www.conferencecare.com/scottish-visitor-levy-schemes-what-you-need-to-know/"
+  },
+  {
+   "name": "Wales visitor levy",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "£1.30 per person per night (council opt-in; Cardiff from 1 Apr 2027)",
+   "status": "announced",
+   "source": "https://www.comfort-insurance.co.uk/blog/visitor-levies-in-scotland-and-wales-everything-you-need-to-know"
+  },
+  {
+   "name": "England overnight visitor levy",
+   "category": "consumption_indirect",
+   "visibility": "partly_visible",
+   "rate_2026_27": "Uncapped % set by mayors; Bill passed Commons 2nd reading 16 Nov 2026; possible from 2028",
+   "status": "proposed",
+   "source": "https://industry.visiteastofengland.com/articles/overnight-visitor-levy-what-we-know-so-far"
+  }
+ ]
+}
