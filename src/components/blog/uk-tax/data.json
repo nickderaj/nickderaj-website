@@ -1,0 +1,1362 @@
+{
+  "receipts": [
+    { "name": "Income tax", "group": "household", "bn": 329.3 },
+    { "name": "NICs: employee Class 1", "group": "household", "bn": 49.4 },
+    { "name": "NICs: self-employed Class 2 and 4", "group": "household", "bn": 2.6 },
+    { "name": "NICs: employer Class 1", "group": "firms", "bn": 143.9 },
+    {
+      "name": "NICs: other classes and cash/accrual difference (OBR 204.4 minus HMRC cash components 195.9)",
+      "group": "unallocated",
+      "bn": 8.5
+    },
+    { "name": "VAT", "group": "prices", "bn": 180.3 },
+    { "name": "Corporation tax (incl. Pillar 2)", "group": "firms", "bn": 98.3 },
+    { "name": "Petroleum revenue tax (net repayments)", "group": "firms", "bn": -0.4 },
+    { "name": "Fuel duties", "group": "prices", "bn": 24.6 },
+    { "name": "Business rates", "group": "firms", "bn": 33.6 },
+    {
+      "name": "Council tax (incl. high-value surcharge from 2028)",
+      "group": "household",
+      "bn": 50.4
+    },
+    { "name": "VAT refunds (to public bodies)", "group": "unallocated", "bn": 30.5 },
+    { "name": "Capital gains tax", "group": "household", "bn": 24.3 },
+    { "name": "Inheritance tax", "group": "household", "bn": 8.5 },
+    {
+      "name": "Property transaction taxes (SDLT, LBTT, LTT, ATED)",
+      "group": "household",
+      "bn": 16.6
+    },
+    { "name": "Stamp taxes on shares", "group": "firms", "bn": 4.7 },
+    { "name": "Tobacco duties", "group": "prices", "bn": 7.5 },
+    { "name": "Alcohol duties", "group": "prices", "bn": 12.4 },
+    { "name": "Air passenger duty", "group": "prices", "bn": 4.6 },
+    { "name": "Insurance premium tax", "group": "prices", "bn": 9.0 },
+    { "name": "Climate change levy (incl. carbon price support)", "group": "firms", "bn": 1.7 },
+    { "name": "Bank levy", "group": "firms", "bn": 1.5 },
+    { "name": "Bank surcharge", "group": "firms", "bn": 1.2 },
+    { "name": "Apprenticeship levy", "group": "firms", "bn": 4.3 },
+    { "name": "Digital services tax", "group": "firms", "bn": 0.9 },
+    {
+      "name": "Other HMRC taxes (customs, betting & gaming, SDIL, PPT, landfill, aggregates, DPT, RPDT, CBAM, vaping)",
+      "group": "prices",
+      "bn": 11.2
+    },
+    { "name": "Vehicle excise duty paid by households", "group": "household", "bn": 5.5 },
+    { "name": "Vehicle excise duty paid by businesses", "group": "firms", "bn": 3.5 },
+    { "name": "TV licence fee receipts", "group": "charges", "bn": 3.9 },
+    {
+      "name": "Environmental levies (RO, CfD, FiT, Capacity Market, WHD, RAB etc.)",
+      "group": "charges",
+      "bn": 13.7
+    },
+    { "name": "UK Emissions Trading Scheme auction receipts", "group": "charges", "bn": 2.1 },
+    { "name": "Energy profits levy", "group": "firms", "bn": 2.8 },
+    { "name": "Electricity generator levy", "group": "firms", "bn": 0.0 },
+    { "name": "Other taxes (not itemised by OBR)", "group": "unallocated", "bn": 13.6 }
+  ],
+  "forecast": [
+    { "year": "2024-25", "taxesBn": 1013, "pct": 34.5, "status": "outturn" },
+    { "year": "2025-26", "taxesBn": 1105, "pct": 36.0, "status": "outturn" },
+    { "year": "2026-27", "taxesBn": 1183, "pct": 37.2, "status": "forecast" },
+    { "year": "2027-28", "taxesBn": 1249, "pct": 37.9, "status": "forecast" },
+    { "year": "2028-29", "taxesBn": 1301, "pct": 38.1, "status": "forecast" },
+    { "year": "2029-30", "taxesBn": 1361, "pct": 38.4, "status": "forecast" },
+    { "year": "2030-31", "taxesBn": 1415, "pct": 38.5, "status": "forecast" },
+    { "year": "2031-32", "taxesBn": 1468, "pct": 38.6, "status": "forecast" }
+  ],
+  "history": [
+    { "year": "1948-49", "pct": 37.2, "approx": true, "forecast": false },
+    { "year": "1949-50", "pct": 36.9, "approx": true, "forecast": false },
+    { "year": "1950-51", "pct": 36.0, "approx": true, "forecast": false },
+    { "year": "1951-52", "pct": 34.9, "approx": true, "forecast": false },
+    { "year": "1952-53", "pct": 33.8, "approx": true, "forecast": false },
+    { "year": "1953-54", "pct": 31.9, "approx": true, "forecast": false },
+    { "year": "1954-55", "pct": 30.9, "approx": true, "forecast": false },
+    { "year": "1955-56", "pct": 29.8, "approx": true, "forecast": false },
+    { "year": "1956-57", "pct": 29.3, "approx": true, "forecast": false },
+    { "year": "1957-58", "pct": 28.9, "approx": true, "forecast": false },
+    { "year": "1958-59", "pct": 29.5, "approx": true, "forecast": false },
+    { "year": "1959-60", "pct": 28.5, "approx": true, "forecast": false },
+    { "year": "1960-61", "pct": 27.9, "approx": true, "forecast": false },
+    { "year": "1961-62", "pct": 29.6, "approx": true, "forecast": false },
+    { "year": "1962-63", "pct": 29.6, "approx": true, "forecast": false },
+    { "year": "1963-64", "pct": 28.7, "approx": true, "forecast": false },
+    { "year": "1964-65", "pct": 29.2, "approx": true, "forecast": false },
+    { "year": "1965-66", "pct": 30.6, "approx": true, "forecast": false },
+    { "year": "1966-67", "pct": 31.5, "approx": true, "forecast": false },
+    { "year": "1967-68", "pct": 32.6, "approx": true, "forecast": false },
+    { "year": "1968-69", "pct": 33.8, "approx": true, "forecast": false },
+    { "year": "1969-70", "pct": 35.1, "approx": true, "forecast": false },
+    { "year": "1970-71", "pct": 33.7, "approx": true, "forecast": false },
+    { "year": "1971-72", "pct": 32.0, "approx": true, "forecast": false },
+    { "year": "1972-73", "pct": 30.1, "approx": true, "forecast": false },
+    { "year": "1973-74", "pct": 30.1, "approx": true, "forecast": false },
+    { "year": "1974-75", "pct": 32.3, "approx": true, "forecast": false },
+    { "year": "1975-76", "pct": 33.3, "approx": true, "forecast": false },
+    { "year": "1976-77", "pct": 32.7, "approx": true, "forecast": false },
+    { "year": "1977-78", "pct": 31.6, "approx": true, "forecast": false },
+    { "year": "1978-79", "pct": 30.4, "approx": true, "forecast": false },
+    { "year": "1979-80", "pct": 31.2, "approx": true, "forecast": false },
+    { "year": "1980-81", "pct": 32.3, "approx": true, "forecast": false },
+    { "year": "1981-82", "pct": 33.8, "approx": true, "forecast": false },
+    { "year": "1982-83", "pct": 33.6, "approx": true, "forecast": false },
+    { "year": "1983-84", "pct": 33.0, "approx": true, "forecast": false },
+    { "year": "1984-85", "pct": 33.5, "approx": true, "forecast": false },
+    { "year": "1985-86", "pct": 32.7, "approx": true, "forecast": false },
+    { "year": "1986-87", "pct": 32.4, "approx": true, "forecast": false },
+    { "year": "1987-88", "pct": 31.6, "approx": true, "forecast": false },
+    { "year": "1988-89", "pct": 31.1, "approx": true, "forecast": false },
+    { "year": "1989-90", "pct": 30.6, "approx": true, "forecast": false },
+    { "year": "1990-91", "pct": 30.3, "approx": true, "forecast": false },
+    { "year": "1991-92", "pct": 30.1, "approx": true, "forecast": false },
+    { "year": "1992-93", "pct": 29.0, "approx": true, "forecast": false },
+    { "year": "1993-94", "pct": 28.3, "approx": true, "forecast": false },
+    { "year": "1994-95", "pct": 29.3, "approx": true, "forecast": false },
+    { "year": "1995-96", "pct": 30.1, "approx": true, "forecast": false },
+    { "year": "1996-97", "pct": 29.7, "approx": true, "forecast": false },
+    { "year": "1997-98", "pct": 31.0, "approx": true, "forecast": false },
+    { "year": "1998-99", "pct": 31.7, "approx": true, "forecast": false },
+    { "year": "1999-00", "pct": 32.5, "approx": true, "forecast": false },
+    { "year": "2000-01", "pct": 33.0, "approx": true, "forecast": false },
+    { "year": "2001-02", "pct": 32.2, "approx": true, "forecast": false },
+    { "year": "2002-03", "pct": 31.4, "approx": true, "forecast": false },
+    { "year": "2003-04", "pct": 32.2, "approx": true, "forecast": false },
+    { "year": "2004-05", "pct": 32.8, "approx": true, "forecast": false },
+    { "year": "2005-06", "pct": 33.3, "approx": true, "forecast": false },
+    { "year": "2006-07", "pct": 33.6, "approx": true, "forecast": false },
+    { "year": "2007-08", "pct": 33.4, "approx": true, "forecast": false },
+    { "year": "2008-09", "pct": 32.1, "approx": true, "forecast": false },
+    { "year": "2009-10", "pct": 32.3, "approx": true, "forecast": false },
+    { "year": "2010-11", "pct": 33.1, "approx": true, "forecast": false },
+    { "year": "2011-12", "pct": 33.3, "approx": true, "forecast": false },
+    { "year": "2012-13", "pct": 32.7, "approx": true, "forecast": false },
+    { "year": "2013-14", "pct": 32.6, "approx": true, "forecast": false },
+    { "year": "2014-15", "pct": 32.5, "approx": true, "forecast": false },
+    { "year": "2015-16", "pct": 32.8, "approx": true, "forecast": false },
+    { "year": "2016-17", "pct": 33.4, "approx": true, "forecast": false },
+    { "year": "2017-18", "pct": 33.3, "approx": true, "forecast": false },
+    { "year": "2018-19", "pct": 33.6, "approx": true, "forecast": false },
+    { "year": "2019-20", "pct": 32.9, "approx": false, "forecast": false },
+    { "year": "2020-21", "pct": 33.8, "approx": true, "forecast": false },
+    { "year": "2021-22", "pct": 34.7, "approx": true, "forecast": false },
+    { "year": "2022-23", "pct": 35.3, "approx": true, "forecast": false },
+    { "year": "2023-24", "pct": 35.0, "approx": true, "forecast": false },
+    { "year": "2024-25", "pct": 34.5, "approx": false, "forecast": false },
+    { "year": "2025-26", "pct": 36.0, "approx": false, "forecast": false },
+    { "year": "2026-27", "pct": 37.2, "approx": false, "forecast": true },
+    { "year": "2027-28", "pct": 37.9, "approx": false, "forecast": true },
+    { "year": "2028-29", "pct": 38.1, "approx": false, "forecast": true },
+    { "year": "2029-30", "pct": 38.4, "approx": false, "forecast": true },
+    { "year": "2030-31", "pct": 38.5, "approx": false, "forecast": true },
+    { "year": "2031-32", "pct": 38.6, "approx": false, "forecast": true }
+  ],
+  "drag": [
+    { "year": "2022-23", "bn": -4.1, "forecast": false },
+    { "year": "2023-24", "bn": 11.4, "forecast": false },
+    { "year": "2024-25", "bn": 27.2, "forecast": false },
+    { "year": "2025-26", "bn": 32.7, "forecast": false },
+    { "year": "2026-27", "bn": 42.6, "forecast": true },
+    { "year": "2027-28", "bn": 49.2, "forecast": true },
+    { "year": "2028-29", "bn": 54.3, "forecast": true },
+    { "year": "2029-30", "bn": 60.3, "forecast": true },
+    { "year": "2030-31", "bn": 66.6, "forecast": true }
+  ],
+  "household": [
+    { "tax": "Income tax", "gbp": 10595, "kind": "direct" },
+    { "tax": "Employee/self-employed NICs", "gbp": 3256, "kind": "direct" },
+    { "tax": "Student loan repayments", "gbp": 158, "kind": "direct" },
+    { "tax": "Council tax and NI rates (net of rebates)", "gbp": 1734, "kind": "direct" },
+    { "tax": "VAT", "gbp": 3553, "kind": "indirect" },
+    { "tax": "Tobacco duty", "gbp": 278, "kind": "indirect" },
+    { "tax": "Beer and cider duty", "gbp": 127, "kind": "indirect" },
+    { "tax": "Wine and spirits duty", "gbp": 268, "kind": "indirect" },
+    { "tax": "Fuel duty (final)", "gbp": 498, "kind": "indirect" },
+    { "tax": "Vehicle excise duty (final)", "gbp": 229, "kind": "indirect" },
+    { "tax": "TV licence", "gbp": 62, "kind": "indirect" },
+    { "tax": "Stamp duty on house purchase", "gbp": 230, "kind": "indirect" },
+    { "tax": "Customs duties", "gbp": 1, "kind": "indirect" },
+    { "tax": "Betting taxes", "gbp": 98, "kind": "indirect" },
+    { "tax": "Insurance premium tax", "gbp": 151, "kind": "indirect" },
+    { "tax": "Air passenger duty", "gbp": 101, "kind": "indirect" },
+    { "tax": "National Lottery fund", "gbp": 62, "kind": "indirect" },
+    { "tax": "Other final indirect", "gbp": 44, "kind": "indirect" },
+    { "tax": "Business rates (passed through)", "gbp": 300, "kind": "passed" },
+    { "tax": "Employer NICs (passed through)", "gbp": 825, "kind": "passed" },
+    { "tax": "Fuel duty (intermediate)", "gbp": 132, "kind": "passed" },
+    { "tax": "Vehicle excise duty (intermediate)", "gbp": 36, "kind": "passed" },
+    { "tax": "Other intermediate taxes", "gbp": 366, "kind": "passed" }
+  ],
+  "quintiles": [
+    {
+      "quintile": "Bottom",
+      "gross_income": 23495,
+      "disposable_income": 19799,
+      "direct_taxes": 3696,
+      "indirect_taxes": 4929,
+      "direct_pct_gross": 15.7,
+      "indirect_pct_gross": 21.0,
+      "all_taxes_pct_gross": 36.7,
+      "indirect_pct_disposable": 24.9
+    },
+    {
+      "quintile": "2nd",
+      "gross_income": 40291,
+      "disposable_income": 33983,
+      "direct_taxes": 6308,
+      "indirect_taxes": 6072,
+      "direct_pct_gross": 15.7,
+      "indirect_pct_gross": 15.1,
+      "all_taxes_pct_gross": 30.7,
+      "indirect_pct_disposable": 17.9
+    },
+    {
+      "quintile": "3rd",
+      "gross_income": 57463,
+      "disposable_income": 46981,
+      "direct_taxes": 10482,
+      "indirect_taxes": 6856,
+      "direct_pct_gross": 18.2,
+      "indirect_pct_gross": 11.9,
+      "all_taxes_pct_gross": 30.2,
+      "indirect_pct_disposable": 14.6
+    },
+    {
+      "quintile": "4th",
+      "gross_income": 79737,
+      "disposable_income": 62724,
+      "direct_taxes": 17012,
+      "indirect_taxes": 8268,
+      "direct_pct_gross": 21.3,
+      "indirect_pct_gross": 10.4,
+      "all_taxes_pct_gross": 31.7,
+      "indirect_pct_disposable": 13.2
+    },
+    {
+      "quintile": "Top",
+      "gross_income": 143345,
+      "disposable_income": 102130,
+      "direct_taxes": 41215,
+      "indirect_taxes": 10688,
+      "direct_pct_gross": 28.8,
+      "indirect_pct_gross": 7.5,
+      "all_taxes_pct_gross": 36.2,
+      "indirect_pct_disposable": 10.5
+    },
+    {
+      "quintile": "All",
+      "gross_income": 68866,
+      "disposable_income": 53123,
+      "direct_taxes": 15743,
+      "indirect_taxes": 7363,
+      "direct_pct_gross": 22.9,
+      "indirect_pct_gross": 10.7,
+      "all_taxes_pct_gross": 33.6,
+      "indirect_pct_disposable": 13.9
+    }
+  ],
+  "energy": {
+    "Jan-Mar 2027": [
+      { "c": "Wholesale direct fuel (incl. CfD and backwardation)", "gbp": 1177.65, "levy": false },
+      { "c": "Capacity Market", "gbp": 38.44, "levy": true },
+      { "c": "Networks", "gbp": 417.34, "levy": false },
+      { "c": "Policy costs", "gbp": 96.39, "levy": true },
+      { "c": "Operating costs", "gbp": 203.94, "levy": false },
+      { "c": "Debt-related costs", "gbp": 65.0, "levy": false },
+      { "c": "Industry charges", "gbp": 35.29, "levy": false },
+      { "c": "Smart meter net cost change", "gbp": -6.93, "levy": false },
+      { "c": "EBIT", "gbp": 51.75, "levy": false },
+      { "c": "Headroom", "gbp": 24.33, "levy": false },
+      { "c": "VAT (gas only; electricity 0%)", "gbp": 54.49, "levy": true },
+      { "c": "Levelisation allowance (approx.)", "gbp": 8, "levy": false }
+    ],
+    "Oct-Dec 2026": [
+      { "c": "Wholesale direct fuel (incl. CfD and backwardation)", "gbp": 773.98, "levy": false },
+      { "c": "Capacity Market", "gbp": 38.44, "levy": true },
+      { "c": "Networks", "gbp": 417.34, "levy": false },
+      { "c": "Policy costs", "gbp": 96.39, "levy": true },
+      { "c": "Operating costs", "gbp": 203.94, "levy": false },
+      { "c": "Debt-related costs", "gbp": 51.79, "levy": false },
+      { "c": "Industry charges", "gbp": 35.29, "levy": false },
+      { "c": "Smart meter net cost change", "gbp": -6.93, "levy": false },
+      { "c": "EBIT", "gbp": 45.72, "levy": false },
+      { "c": "Headroom", "gbp": 18.13, "levy": false },
+      { "c": "VAT (gas only; electricity 0%)", "gbp": 40.97, "levy": true },
+      { "c": "Levelisation allowance (approx.)", "gbp": 8, "levy": false }
+    ]
+  },
+  "energyTotals": { "Jan-Mar 2027": 2166, "Oct-Dec 2026": 1723 },
+  "policy": [
+    { "c": "Renewables Obligation", "gbp": 20.5 },
+    { "c": "Feed-in Tariffs", "gbp": 20.1 },
+    { "c": "Warm Home Discount (elec + gas)", "gbp": 36.5 },
+    { "c": "Nuclear RAB (Sizewell C)", "gbp": 11.6 },
+    { "c": "Network Charging Compensation", "gbp": 2.6 },
+    { "c": "AAHEDC", "gbp": 1.2 },
+    { "c": "Green Gas Levy", "gbp": 3.8 }
+  ],
+  "inventory": [
+    {
+      "name": "Income tax (rUK)",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "20/40/45%; PA £12,570, HRT £50,270, ART £125,140 frozen to Apr 2031",
+      "bn": 329.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Scottish income tax",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "19/20/21/42/45/48%",
+      "bn": 18.6,
+      "year": "2024-25",
+      "status": "in_force"
+    },
+    {
+      "name": "Welsh rates of income tax",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "10p per band (aligned with England)",
+      "bn": 3.3,
+      "year": "2024-25",
+      "status": "in_force"
+    },
+    {
+      "name": "Employee Class 1 NICs",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "8% / 2%",
+      "bn": 49.4,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Class 2 and 4 NICs (self-employed)",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "Class 4 6% / 2%; Class 2 treated as paid at profits >= £7,105, voluntary £3.65/wk below",
+      "bn": 2.62,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Class 3 NICs (voluntary)",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "£18.40/wk",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Capital gains tax",
+      "cat": "property_wealth",
+      "vis": "partly_visible",
+      "rate": "",
+      "bn": 24.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Dividend tax",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "10.75 / 35.75 / 39.35%",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Savings and property income rate rise (+4pp vs today)",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "20/40/45% now; 24/44/49% from 6 Apr 2027",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Trust income tax",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "45% (39.35% dividends) above £500",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Inheritance tax",
+      "cat": "property_wealth",
+      "vis": "partly_visible",
+      "rate": "40%; NRB £325k and RNRB £175k frozen to 5 Apr 2031",
+      "bn": 8.5,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "IHT: 100% APR/BPR capped at £2.5m",
+      "cat": "property_wealth",
+      "vis": "invisible",
+      "rate": "£2.5m combined at 100%, 50% above (from 6 Apr 2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "IHT: unused pensions brought into estates",
+      "cat": "property_wealth",
+      "vis": "invisible",
+      "rate": "deaths from April 2027 (date per secondary sources)",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Personal tax threshold freezes (fiscal drag)",
+      "cat": "household_direct",
+      "vis": "invisible",
+      "rate": "PA, HRT, NICs thresholds frozen to Apr 2031",
+      "bn": 42.6,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "£100k personal allowance taper",
+      "cat": "household_direct",
+      "vis": "invisible",
+      "rate": "60% income tax (62% with 2% NIC) marginal rate £100,000-£125,140; threshold frozen since 2010",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "High Income Child Benefit Charge",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "1% of Child Benefit per £200 over £60,000; fully withdrawn at £80,000",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Plan 2 student loan repayments",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "9% above £29,385; frozen 3 years from Apr 2027",
+      "bn": 5.0,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Pension salary-sacrifice NICs cap",
+      "cat": "household_direct",
+      "vis": "invisible",
+      "rate": "NICs on sacrificed pension contributions above £2,000/yr from 6 Apr 2029",
+      "bn": 4.7,
+      "year": "2029-30",
+      "status": "announced"
+    },
+    {
+      "name": "Council tax (England, Scotland, Wales)",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Average Band D England £2,392 (+4.9%)",
+      "bn": 50.4,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Council tax long-term empty homes premium",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Up to +100% (1-5 yrs), +200% (5-10), +300% (10+); 170,000 dwellings charged in 2026",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Council tax second homes premium",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Up to +100% (from Apr 2025); 176,000 dwellings charged in 2026",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "High Value Council Tax Surcharge ('mansion tax')",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "£2,500-£7,500 a year on £2m+ homes, England, from 1 Apr 2028",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Northern Ireland domestic rates (regional + district)",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Regional 0.5559p per £ of capital value plus district rate",
+      "bn": 0.9,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Stamp Duty Land Tax (England & NI)",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "0/2/5/10/12%; +5pp additional dwellings; +2pp non-residents",
+      "bn": 15.16,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Land and Buildings Transaction Tax (Scotland)",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Nil band £145,000; 2% to 12% above £750,000",
+      "bn": 0.952,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Land Transaction Tax (Wales)",
+      "cat": "property_wealth",
+      "vis": "visible",
+      "rate": "Nil band £225,000; 6% to 12% above £1.5m",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Annual Tax on Enveloped Dwellings",
+      "cat": "property_wealth",
+      "vis": "invisible",
+      "rate": "£4,600 to £303,450 a year (2026-27)",
+      "bn": 0.139,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Residential Property Developer Tax",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.089,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Building Safety Levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "Per m2 of new residential floorspace set by council (e.g. £12.70 to £100.35); from 1 Oct 2026",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Community Infrastructure Levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "£/m2 set locally",
+      "bn": 1.03,
+      "year": "2018-19",
+      "status": "in_force"
+    },
+    {
+      "name": "VAT",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "20% / 5% / 0%",
+      "bn": 180.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Import VAT (non-postponed)",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "20% of duty-inclusive value",
+      "bn": 9.0,
+      "year": "2024-25",
+      "status": "in_force"
+    },
+    {
+      "name": "VAT on domestic electricity: temporary zero rate (relief)",
+      "cat": "consumption_indirect",
+      "vis": "visible",
+      "rate": "0% in GB 1 Oct 2026 to 30 Jun 2027 (NI 5%, gas 5%)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "VAT on private school fees",
+      "cat": "consumption_indirect",
+      "vis": "visible",
+      "rate": "20% since 1 Jan 2025",
+      "bn": 1.51,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "VAT on public/workplace EV charging",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "20% (confirmed from 1 Nov 2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Customs duties",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "UK Global Tariff, varies",
+      "bn": 4.97,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Fuel duty",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "52.95p/litre (60.59p from 1 Jul 2027)",
+      "bn": 24.6,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Alcohol duty",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "Per litre of alcohol, e.g. beer £22.58, wine 8.5-22% £30.62, spirits £33.99",
+      "bn": 12.4,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Tobacco duty",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "Cigarettes 16.5% + £394.09/1,000 (min £518.75); HRT £574.30/kg",
+      "bn": 7.5,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Vaping Products Duty",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "£2.20 per 10ml (from 1 Oct 2026)",
+      "bn": 0.2,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Soft Drinks Industry Levy",
+      "cat": "consumption_indirect",
+      "vis": "embedded",
+      "rate": "£2.08 / £2.78 per 10 litres",
+      "bn": 0.354,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Insurance Premium Tax",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "12% standard / 20% higher",
+      "bn": 9.0,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Air Passenger Duty",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "£8 to £1,141 per departing passenger",
+      "bn": 4.6,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Scottish Air Departure Tax",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "Replaces APD in Scotland from 1 Apr 2027; rates set by Scottish Government",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Vehicle Excise Duty",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "£200 standard; first year £10-£5,690",
+      "bn": 8.9,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "VED Expensive Car Supplement",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "£440 a year, years 2-6, cars listed over £40,000 (£50,000 for EVs)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "eVED pay-per-mile charge for EVs",
+      "cat": "household_direct",
+      "vis": "visible",
+      "rate": "3p/mile BEV, 1.5p/mile PHEV from Apr 2028",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Company car benefit-in-kind",
+      "cat": "household_direct",
+      "vis": "partly_visible",
+      "rate": "BEV 4% of list price (2026-27), rising to 9% by 2029-30",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Remote Gaming Duty",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "40% of gross gambling yield",
+      "bn": 3.831,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "General Betting Duty",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "15% (25% on remote bets from 1 Apr 2027)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Machine Games Duty",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "5 / 20 / 25%",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Lottery Duty",
+      "cat": "consumption_indirect",
+      "vis": "invisible",
+      "rate": "12% of ticket sales",
+      "bn": 0.952,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "National Lottery good-causes share",
+      "cat": "levy_fee",
+      "vis": "invisible",
+      "rate": "~21% of ticket sales",
+      "bn": 1.713,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Statutory gambling levy",
+      "cat": "levy_fee",
+      "vis": "invisible",
+      "rate": "0.1% to 1.1% of gross gambling yield",
+      "bn": 0.12,
+      "year": "first year (2025-26)",
+      "status": "in_force"
+    },
+    {
+      "name": "Plastic Packaging Tax",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£228.82 per tonne",
+      "bn": 0.256,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Packaging Extended Producer Responsibility fees",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "Material-based fees (modulated +20% / -7.5%)",
+      "bn": 1.56,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Deposit Return Scheme",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "20p refundable deposit from 1 Oct 2027",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Landfill Tax (England & NI)",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£130.75 / £8.65 per tonne",
+      "bn": 0.623,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Scottish Landfill Tax",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£130.75 / £8.65 per tonne",
+      "bn": 0.056,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Welsh Landfill Disposals Tax",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£130.75 / £8.65; unauthorised £196.15 per tonne",
+      "bn": 0.0317,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Aggregates Levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£2.16 per tonne (devolved in Scotland from Apr 2026)",
+      "bn": 0.369,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Climate Change Levy (incl. Carbon Price Support)",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£0.00801/kWh electricity and gas",
+      "bn": 1.79,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Carbon Price Support",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£0.00331/kWh gas (to 31 Mar 2028); abolition from Apr 2028 announced",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "UK Emissions Trading Scheme",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "Market carbon price",
+      "bn": 2.1,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "UK Carbon Border Adjustment Mechanism",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "Quarterly ETS-linked rates from 1 Jan 2027",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Environmental levies on energy bills (total)",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "~£96 policy costs + £38 Capacity Market on a typical household bill",
+      "bn": 13.7,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Renewables Obligation",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "Buy-out £69.34/ROC; 75% of domestic cost moved to Exchequer from Apr 2026; ~£20.5 per typical household (Jan-Mar 2027)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Contracts for Difference levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "Inside wholesale line; LCCC forecasts negative levy Oct 2026-Mar 2027 (-£0.665 and -£2.461/MWh)",
+      "bn": 3.2,
+      "year": "average over Nov-2025 EFO forecast",
+      "status": "in_force"
+    },
+    {
+      "name": "Feed-in Tariffs levy",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "~£20.1 per typical household (Jan-Mar 2027)",
+      "bn": 1.844,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Capacity Market levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "£38.44 per typical household (inside wholesale line)",
+      "bn": 3.8,
+      "year": "average over Nov-2025 EFO forecast",
+      "status": "in_force"
+    },
+    {
+      "name": "Warm Home Discount levy",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "~£36.5 per typical household (elec + gas); funds £150 rebates",
+      "bn": 1.1,
+      "year": "average over Nov-2025 EFO forecast",
+      "status": "in_force"
+    },
+    {
+      "name": "Nuclear RAB levy (Sizewell C)",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "~£11.6 per typical household (Jan-Mar 2027)",
+      "bn": 0.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Green Gas Levy",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "£3.82 per gas customer",
+      "bn": 0.2,
+      "year": "average over Nov-2025 EFO forecast",
+      "status": "in_force"
+    },
+    {
+      "name": "Electricity Generator Levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "55% from 1 Jul 2026 (was 45%)",
+      "bn": 0.6,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Energy Profits Levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "38% to 31 Mar 2030",
+      "bn": 2.8,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Petroleum Revenue Tax",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "0% since 2016; net repayments",
+      "bn": -0.443,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "EA water abstraction charges",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "Environment Agency charging scheme",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Employer NICs",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "15% above £5,000",
+      "bn": 143.9,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Apprenticeship levy",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "",
+      "bn": 4.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Immigration Skills Charge",
+      "cat": "levy_fee",
+      "vis": "invisible",
+      "rate": "£1,320 per worker per year (large/medium), £480 (small/charity)",
+      "bn": 0.594,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Business rates",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "England 38.2p to 50.8p in the £",
+      "bn": 33.6,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Corporation tax (incl. Pillar 2)",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "25% main / 19% small; 15% global minimum via Pillar 2",
+      "bn": 98.3,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Diverted Profits Tax (replaced by UTPP in CT from 1 Jan 2026)",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "Repealed for periods from 1 Jan 2026",
+      "bn": 0.604,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Digital Services Tax",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "2% of UK-user revenues",
+      "bn": 0.9,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Bank levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 1.5,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Bank surcharge",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "3% (6% from 1 Jan 2027 to 31 Mar 2028)",
+      "bn": 1.2,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Bank of England levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.596,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Economic Crime Levy",
+      "cat": "business_passthrough",
+      "vis": "embedded",
+      "rate": "£0 / £10k / £36k / £500k / £1m by UK revenue band",
+      "bn": 0.126,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "FCA periodic fees",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "Annual funding requirement",
+      "bn": 0.789,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "FSCS levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.247,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Financial Ombudsman levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "£86m levy plus £680 case fee",
+      "bn": 0.086,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Pension Protection Fund levy",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.038,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Stamp duty / SDRT on shares",
+      "cat": "property_wealth",
+      "vis": "partly_visible",
+      "rate": "0.5%",
+      "bn": 4.7,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "VPAG branded-medicines clawback",
+      "cat": "business_passthrough",
+      "vis": "invisible",
+      "rate": "14.5% + 1% (2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Online Safety Act fees",
+      "cat": "levy_fee",
+      "vis": "invisible",
+      "rate": "Tariff on platforms with qualifying worldwide revenue >= £250m (from 2026-27)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Levy-funded bodies",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.616,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Land Registry fees (ONS: registration of title tax)",
+      "cat": "levy_fee",
+      "vis": "partly_visible",
+      "rate": "",
+      "bn": 0.492,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Companies House fees (ONS: registration tax)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "",
+      "bn": 0.252,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "British Transport Police charges",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.145,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "DVLA new car registration fees",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.129,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Lighthouse dues",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.1,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "ATOL protection contribution",
+      "cat": "levy_fee",
+      "vis": "embedded",
+      "rate": "",
+      "bn": 0.08,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "TV licence fee",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£180 colour, £60.50 black-and-white",
+      "bn": 3.879,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Licence fee scope reform (official consultation)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "Green Paper reviews scope (names BBC online/Sounds) and 'differential rates for specific types of users'; excludes household tax, general taxation and streamer revenue levy as replacements",
+      "bn": null,
+      "year": "",
+      "status": "proposed"
+    },
+    {
+      "name": "TV licence required for streaming-service subscribers (Netflix/Prime/Disney+ etc.)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "Reportedly full fee (£180 now) from 2028 at earliest; YouTube, TikTok, Instagram excluded; Netflix inclusion disputed",
+      "bn": null,
+      "year": "",
+      "status": "reported"
+    },
+    {
+      "name": "£11/month broadband fee to fund BBC",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "Reported option, Sept 2026; conflicts with Green Paper exclusion of a new household tax",
+      "bn": null,
+      "year": "",
+      "status": "reported"
+    },
+    {
+      "name": "Immigration Health Surcharge",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£1,035 per adult per year",
+      "bn": 2.319,
+      "year": "2025-26",
+      "status": "in_force"
+    },
+    {
+      "name": "Home Office immigration and nationality fees",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "e.g. naturalisation £1,709 (+£130 ceremony); settlement ~£2,703 above cost",
+      "bn": 6.0,
+      "year": "2026-27",
+      "status": "in_force"
+    },
+    {
+      "name": "Electronic Travel Authorisation",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£20 (from 8 Apr 2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "NHS prescription charge (England)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£9.90 per item (frozen); PPC £114.50",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Passport fee (adult online)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "~£102 (from 8 Apr 2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Court fees (e.g. divorce)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "Divorce £628 (from Jul 2026); enhanced above-cost fees",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "MOT test (statutory maximum)",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£54.85 car (no VAT)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Dartford Crossing charge",
+      "cat": "levy_fee",
+      "vis": "visible",
+      "rate": "£3.50 car (£2.80 pre-pay)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Edinburgh visitor levy",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "5% of accommodation, first 5 nights (from 24 Jul 2026)",
+      "bn": null,
+      "year": "",
+      "status": "in_force"
+    },
+    {
+      "name": "Glasgow visitor levy",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "5%, no night cap (from 25 Jan 2027)",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "Wales visitor levy",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "£1.30 per person per night (council opt-in; Cardiff from 1 Apr 2027)",
+      "bn": null,
+      "year": "",
+      "status": "announced"
+    },
+    {
+      "name": "England overnight visitor levy",
+      "cat": "consumption_indirect",
+      "vis": "partly_visible",
+      "rate": "Uncapped % set by mayors; Bill passed Commons 2nd reading 16 Nov 2026; possible from 2028",
+      "bn": null,
+      "year": "",
+      "status": "proposed"
+    }
+  ]
+}
