@@ -9,6 +9,7 @@ import rehypeSlug from 'rehype-slug';
 import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import type { AltChartKind } from './AltCorrelationChart.tsx';
+import type { TvLicenceChartKind } from './TvLicenceChart.tsx';
 import type { UkTaxChartKind } from './UkTaxChart.tsx';
 
 const CommodityRatioChart = lazy(() =>
@@ -22,6 +23,9 @@ const GoldRealYieldChart = lazy(() =>
 );
 const RiemannChart = lazy(() =>
   import('./RiemannChart.tsx').then((m) => ({ default: m.RiemannChart })),
+);
+const TvLicenceChart = lazy(() =>
+  import('./TvLicenceChart.tsx').then((m) => ({ default: m.TvLicenceChart })),
 );
 const UkTaxChart = lazy(() => import('./UkTaxChart.tsx').then((m) => ({ default: m.UkTaxChart })));
 const OilReservesMap = lazy(() =>
@@ -182,6 +186,11 @@ export function Markdown({ content, postSlug = '' }: { content: string; postSlug
               : 'industries'
           }
         />
+      </Suspense>
+    ),
+    'tv-licence-chart': ({ kind }: { kind?: string }) => (
+      <Suspense fallback={Fallback}>
+        <TvLicenceChart kind={(kind ?? 'tiles') as TvLicenceChartKind} />
       </Suspense>
     ),
     'uk-tax-chart': ({ kind, period }: { kind?: string; period?: string }) => (

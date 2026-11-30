@@ -1,22 +1,32 @@
 ---
-title: 'UK taxes and levies, by who pays them'
+title: 'The TV licence fee in numbers, and where it sits among UK taxes'
 date: '2026-11-29'
-description: 'Every UK tax, levy and tax-like charge found in official sources, grouped by who legally pays it. Revenue, 2026-27 rates, household figures, energy bills and the BBC licence fee review, with charts.'
-tags: ['tax', 'uk', 'data']
+description: 'TV licence rates, revenue, licences in force, evasion, enforcement and the BBC Charter review from official sources, then the wider set of UK taxes and levies it sits among, with charts.'
+tags: ['tv licence', 'bbc', 'tax', 'uk', 'data']
 ---
 
-This post sets out UK taxes, levies and compulsory charges as published in official sources: the Office for Budget Responsibility (OBR), HMRC, the Office for National Statistics (ONS), Ofgem, the Budget 2026 documents and the BBC Charter Review Green Paper. All figures are as of 29 November 2026. Each chart names its source and its measurement basis. Where a figure could not be checked against a primary source, the post says so.
+This post is about the UK TV licence fee. It sets out the fee, what it raises, how many licences are in force, evasion, enforcement and the BBC Charter review, using the Television Licence Fee Trust Statements, National Audit Office (NAO) reports, DCMS, the BBC Charter Review Green Paper and legislation. The second half places the licence fee among the other UK taxes, levies and compulsory charges, using the Office for Budget Responsibility (OBR), HMRC, the Office for National Statistics (ONS) and Ofgem.
+
+All figures are as of 29 November 2026. Each chart names its source and its basis. Where a figure could not be checked against a primary source, the post says so. Items from press reports are labelled as press reports.
 
 <table-of-contents>
-  <li><a href="#how-the-figures-are-counted">How the figures are counted</a></li>
   <li><a href="#headline-figures">Headline figures</a></li>
+  <li><a href="#what-needs-a-licence">What needs a licence</a></li>
+  <li><a href="#the-fee">The fee</a></li>
+  <li><a href="#licences-and-income">Licences and income</a></li>
+  <li><a href="#evasion-and-licensable-viewing">Evasion and licensable viewing</a></li>
+  <li><a href="#collecting-and-enforcing">Collecting and enforcing</a></li>
+  <li><a href="#the-amounts-involved">The amounts involved</a></li>
+  <li><a href="#the-charter-review-and-the-streaming-proposal">The Charter review and the streaming proposal</a></li>
+  <li><a href="#the-licence-fee-among-uk-taxes">The licence fee among UK taxes</a></li>
+  <li><a href="#how-the-figures-are-counted">How the figures are counted</a></li>
+  <li><a href="#headline-tax-figures">Headline tax figures</a></li>
   <li><a href="#who-legally-pays">Who legally pays</a></li>
   <li><a href="#taxes-as-a-share-of-gdp">Taxes as a share of GDP</a></li>
   <li><a href="#frozen-thresholds">Frozen thresholds</a></li>
   <li><a href="#what-households-pay">What households pay</a></li>
   <li><a href="#tax-inside-everyday-prices">Tax inside everyday prices</a></li>
   <li><a href="#energy-bills">Energy bills</a></li>
-  <li><a href="#the-bbc-licence-fee">The BBC licence fee</a></li>
   <li><a href="#rates-2025-26-and-2026-27">Rates, 2025-26 and 2026-27</a></li>
   <li><a href="#devolved-and-local-taxes">Devolved and local taxes</a></li>
   <li><a href="#compulsory-charges-outside-the-tax-total">Compulsory charges outside the tax total</a></li>
@@ -25,6 +35,102 @@ This post sets out UK taxes, levies and compulsory charges as published in offic
   <li><a href="#sources">Sources</a></li>
 </table-of-contents>
 
+## Headline figures
+
+<tv-licence-chart kind="tiles"></tv-licence-chart>
+
+## What needs a licence
+
+| Activity | Licence needed today? | Basis |
+| --- | --- | --- |
+| Watching or recording live TV on any channel or service | Yes | Includes live broadcasts on services that are otherwise on-demand, such as live sport on Netflix and Amazon Prime (Trust Statement 2025/26). |
+| Using BBC iPlayer, live or on demand, on any device | Yes | Required since 1 September 2016 (SI 2016/704). |
+| On-demand programmes from other services, such as Netflix or Prime Video | No | Not licensable on their own. |
+| BBC online services and BBC Sounds | No | The Green Paper names these as the only new services it considers possibly needing a licence. |
+| A licence for subscribers to named streaming services | Not in force | Press-reported for 2028 at the earliest. See the Charter review section. |
+| YouTube, TikTok, Instagram, BBC radio, BBC News website | No | Excluded in every press report on the streaming proposal. |
+
+Concessions in 2025-26: a black and white licence costs £60.50, and blind or severely sight-impaired people pay £90 (50% off). Over-75s who receive Pension Credit get a free licence funded by the BBC. The BBC issued 827,000 free over-75 licences, 282,000 free licences for accommodation for residential care and 123,000 concessionary-rate care licences, over one million households in total. 308,000 households used the Simple Payment Plan.
+
+<tv-licence-chart kind="timeline"></tv-licence-chart>
+
+## The fee
+
+<tv-licence-chart kind="fee"></tv-licence-chart>
+
+- The colour licence is £180 from 1 April 2026, about £15 a month. The rise of £5.50 (3.1%) follows the CPI uplift set by the 2022 licence fee settlement. The fee rises with CPI every April until the current Charter ends on 31 December 2027.
+- The fee was frozen at £159 for 2022-23 and 2023-24, then rose to £169.50 in April 2024 (+6.6%) and £174.50 in April 2025 (+2.9%).
+- The ONS has classed the licence fee as a tax in the national accounts since January 2006. The OBR treats free licences as a tax relief.
+- In law the fee is a licence. Enforcement is through the criminal courts.
+
+## Licences and income
+
+<tv-licence-chart kind="inforce"></tv-licence-chart>
+
+<tv-licence-chart kind="income"></tv-licence-chart>
+
+<tv-licence-chart kind="sales"></tv-licence-chart>
+
+- **2025-26 revenue.** Gross revenue (the value of licences coming into force) was £4,008m (£3,990m in 2024-25). Refunds, revocations and credit losses were £144m (£162m). Net revenue for the Consolidated Fund was £3,879m (£3,843m), up 0.9%, including a £19m write-back of a provision for expected credit losses.
+- **Why income rose.** The NAO attributes the rise to the 2.9% fee increase, largely offset by a 2.6% fall in the number of paid-for licences, to 22.0 million.
+- **Reach.** The BBC reports that 94% of UK adults use BBC services each month and 81% each week. The NAO reports that fewer than 80% of households contribute financially.
+- **Real terms.** The BBC estimated in its Green Paper response that licence fee income was £1.2bn lower in real terms in 2024-25 than at the start of the current Charter. It cited the over-75 policy and the two-year freeze.
+- **Viewing habits.** Ofcom reports that less than 20% of 16 to 24-year-olds' in-home viewing is content from UK broadcasters, against 90% for those aged 75 and over. The BBC reported weekly reach among 16 to 34-year-olds of 63% in 2025-26 (67% in 2024-25).
+
+## Evasion and licensable viewing
+
+Evasion is measured as the difference between licences in force and the estimated number of licensable places. The BBC estimates the number of licensable places from the share of households watching licensable content (the Reach of Licensable Content), using Broadcasters' Audience Research Board (BARB) data.
+
+<tv-licence-chart kind="evasion"></tv-licence-chart>
+
+<tv-licence-chart kind="reach"></tv-licence-chart>
+
+<tv-licence-chart kind="nln"></tv-licence-chart>
+
+- The Trust Statement attributes the fall in the 2025-26 evasion rate mainly to the decline in licensable content consumption. The NAO states that the fall is largely due to changes in viewing habits rather than the effectiveness of the BBC's enforcement activity.
+- Estimated evasion represented about £525m of lost income in 2025-26.
+- The number of "no licence needed" declarations was 3.7 million at 31 March 2026. BBC research indicated that around half of those declaring in 2024 continued to consume licensable content. The NAO puts the potential additional income at up to £323m in 2025-26.
+- In 2025-26 the BBC started using third-party data to identify premises that appear to be using iPlayer, which generated about £0.6m in additional revenue.
+
+## Collecting and enforcing
+
+<tv-licence-chart kind="collection"></tv-licence-chart>
+
+<tv-licence-chart kind="enforcement"></tv-licence-chart>
+
+- **Contract.** Capita administers TV Licensing. The contract expires on 30 June 2027. In December 2025 the BBC signed a three-year extension to 30 June 2030, which the NAO says comes at a significantly higher cost. 64.3% of licences were issued electronically at March 2026 (60.2% a year earlier).
+- **Systems.** The Capita IT upgrade was rated amber-red in March 2026, with 13 core projects delivered at an average delay of 19 months. The upgraded website is expected in late summer 2026 according to the BBC, over a year behind schedule.
+- **Prosecutions.** The 2022/23 Trust Statement reports a 66% reduction in TV Licensing prosecutions in England and Wales over five years. Prosecutions were about 114,000 in 2019 and 40,220 in 2022 (NAO). In 2025 there were 18,246 prosecutions and 16,489 convictions, and 73% of those convicted were women (House of Commons Library).
+- **Gender disparity review.** The BBC completed an independent review of why women are more likely to be prosecuted. It found that factors outside TV Licensing's control, such as more female-only households and women being more likely to experience financial hardship, lead more women into the prosecution process.
+- **PAC.** In 2025 the Public Accounts Committee found the BBC was not doing enough to enforce collection and recommended modernising its approach. The BBC rejected the recommendation to set targets.
+
+## The amounts involved
+
+<tv-licence-chart kind="scale"></tv-licence-chart>
+
+## The Charter review and the streaming proposal
+
+The Charter expires on 31 December 2027. The government published its Green Paper on 16 December 2025 and the consultation closed on 10 March 2026. A White Paper is expected, as reported, before Christmas 2026. Streaming subscriptions already carry 20% VAT. The licence fee itself is outside the scope of VAT.
+
+### Official: Green Paper, 16 December 2025
+
+- The Green Paper "Britain's Story: The Next Chapter" (CP 1459, page 71) says: "we are not considering replacing it with alternative forms of public funding, such as a new tax on households, funding through general taxation, or introducing a levy on the revenues of streaming services to fund the BBC."
+- It says the government is "reviewing the scope of services for which the licence fee is required and considering differential rates for specific types of users."
+- The only new services it names as possibly needing a licence are BBC online services and BBC Sounds. It does not name Netflix, Disney+ or Prime Video.
+- It consults on advertising (from targeted advertising to full advertising) and on a top-up subscription. The consultation closed on 10 March 2026.
+- As of 29 November 2026, no White Paper or consultation response is on gov.uk. DCMS's on-record line, as reported, is that "no final decisions have been made."
+
+### Press-reported, not government policy
+
+- **July 2026.** Culture Secretary Lisa Nandy reportedly told MPs that extending the fee to streaming subscribers was one of the options, with streaming-only homes possibly paying less.
+- **30 September 2026 (as reported by ITV News).** The Culture, Media and Sport Committee called the fee "outdated and no longer fit for purpose" and urged a wider scope by January 2028.
+- **22 to 29 November 2026.** The Times and Sunday Times reported, as relayed by other outlets, that subscribers to Prime Video, Disney+, Discovery+, Paramount+, NOW and HBO Max would need the full licence from 2028 at the earliest, with an announcement expected before Christmas. Netflix appears in reports from 28 and 29 November but not in the earlier service lists. YouTube, TikTok, Instagram, BBC radio and the BBC News website are excluded in every report.
+- **Estimate.** Ampere Analysis modelled up to £1.6bn a year of extra BBC income by 2032 with near-perfect enforcement, about £1bn at the current evasion rate, or alternatively a fee of about £150. This is not a government estimate.
+
+## The licence fee among UK taxes
+
+The ONS counts the licence fee as a tax. At £3.9bn in 2025-26 it was about 0.35% of the £1,105bn of taxes in the OBR's national-accounts measure. The rest of this post sets out those other taxes, levies and charges, grouped by who is legally liable to pay them.
+
 ## How the figures are counted
 
 - **Counted once.** Each tax is placed in one group, under whoever is legally liable to pay it.
@@ -32,7 +138,7 @@ This post sets out UK taxes, levies and compulsory charges as published in offic
 - **Three ledgers exist.** The OBR's national-accounts measure of taxes was £1,105bn in 2025-26. HMRC's cash receipts were £937.8bn and its accrued accounts £966.4bn. The OBR figure includes taxes HMRC does not collect, such as council tax, business rates, vehicle excise duty, the TV licence fee and energy-bill levies.
 - **Total receipts is a different measure.** Public sector current receipts were £1,231bn (40.1% of GDP) in 2025-26. That figure includes about £124bn of interest, dividends and notional depreciation, which are not taxes. Taxes alone were 36.0% of GDP.
 
-## Headline figures
+## Headline tax figures
 
 <uk-tax-chart kind="tiles"></uk-tax-chart>
 
@@ -168,27 +274,6 @@ Ofgem's price cap for a typical dual-fuel home on Direct Debit in Great Britain 
 - **Other schemes.** The Sizewell C nuclear levy began collection on 1 December 2025. The Warm Home Discount covers about 6 million households at £150 each.
 - **Water.** No government tax or levy is included in water bills. The average England and Wales bill is £639 in 2026-27, up 5.4%.
 
-## The BBC licence fee
-
-<uk-tax-chart kind="licence"></uk-tax-chart>
-
-The ONS has classed the licence fee as a tax since 2006. In law it is a licence enforced through the criminal courts. A licence is needed to watch or record live TV on any service, including live sport on streaming platforms, and to use BBC iPlayer. The licence fee rises with CPI in April 2027, the final year of the current Charter. The Charter expires on 31 December 2027. Streaming subscriptions already carry 20% VAT.
-
-### Official: Green Paper, 16 December 2025
-
-- The Green Paper "Britain's Story: The Next Chapter" (CP 1459, page 71) says: "we are not considering replacing it with alternative forms of public funding, such as a new tax on households, funding through general taxation, or introducing a levy on the revenues of streaming services to fund the BBC."
-- It says the government is "reviewing the scope of services for which the licence fee is required and considering differential rates for specific types of users."
-- The only new services it names as possibly needing a licence are BBC online services and BBC Sounds. It does not name Netflix, Disney+ or Prime Video.
-- It consults on advertising (from targeted advertising to full advertising) and on a top-up subscription. The consultation closed on 10 March 2026.
-- As of 29 November 2026, no White Paper or consultation response is on gov.uk. DCMS's on-record line, as reported, is that "no final decisions have been made."
-
-### Press-reported, not government policy
-
-- **July 2026.** Culture Secretary Lisa Nandy reportedly told MPs that extending the fee to streaming subscribers was one of the options, with streaming-only homes possibly paying less.
-- **30 September 2026 (as reported by ITV News).** The Culture, Media and Sport Committee called the fee "outdated and no longer fit for purpose" and urged a wider scope by January 2028.
-- **22 to 29 November 2026.** The Times and Sunday Times reported, as relayed by other outlets, that subscribers to Prime Video, Disney+, Discovery+, Paramount+, NOW and HBO Max would need the full licence from 2028 at the earliest, with an announcement expected before Christmas. Netflix appears in reports from 28 and 29 November but not in the earlier service lists. YouTube, TikTok, Instagram, BBC radio and the BBC News website are excluded in every report.
-- **Estimate.** Ampere Analysis modelled up to £1.6bn a year of extra BBC income by 2032 with near-perfect enforcement, about £1bn at the current evasion rate, or alternatively a fee of about £150. This is not a government estimate.
-
 ## Rates, 2025-26 and 2026-27
 
 Rates for England unless noted, checked against the Budget 2026 rates and allowances annex.
@@ -253,6 +338,10 @@ The table lists 118 taxes, levies and charges found. Filter it by type, visibili
 - The OBR's detailed spreadsheets could not be downloaded when this was compiled, so the split of environmental levies by scheme for 2026-27 and the official tax-to-GDP figures before 2019-20 are not shown. The earlier years in the GDP chart are read off the OBR's published chart.
 - National Insurance is split between employers and employees using HMRC cash receipts, and vehicle excise duty between households and businesses using ONS figures, because the OBR does not split them. Both rows therefore mix measurement bases.
 - Some devolved-tax, financial-regulator and National Lottery figures were taken from summaries of the official publications.
+- TV licence series: licences in force, income, sales, the evasion rate, the reach of licensable content and "no licence needed" declarations are from the National Audit Office's Figure 1 in the Trust Statements. The BBC changed its evasion method in 2019-20 and its audience data source in 2024-25, so the evasion and reach series have two bases that overlap in 2023-24. Evasion estimates carry an error range of about ±0.5 percentage points and have been restated between statements.
+- TV licence fee for 2016 to 2021 comes from published historical fee tables, not from a primary document. The fee for 2022 to 2026 is from the Trust Statements and DCMS.
+- Prosecution figures are published points from different sources (the Ministry of Justice figure for 2017 as reported by The Register, the NAO for 2019 and 2022, a House of Commons Library briefing for 2025), not one continuous series. Some are calendar-year figures and some are year-ending-June figures elsewhere in Parliament's data.
+- The 2021-22 cost of collection (£122.2m) is derived from the NAO's 2022-23 figures.
 - The Contracts for Difference levy: a report that it was cut to zero from 5 November 2026 could not be verified. Ofgem's cap model uses negative expected levy payments for winter 2026-27.
 - The 2025-26 VAT figure is £179.9bn in HMRC cash receipts, £180.3bn in the OBR table and £186.9bn in HMRC's accrued accounts.
 - Budget 2026 was delivered on 28 October 2026 by Chancellor John Healey. Budget 2025 was delivered on 26 November 2025 by Rachel Reeves.
@@ -269,7 +358,9 @@ The table lists 118 taxes, levies and charges found. Filter it by type, visibili
 - [HMRC Notice 701/19, VAT on fuel and power](https://www.gov.uk/guidance/vat-on-fuel-and-power-notice-70119)
 - [BBC Charter Review Green Paper, "Britain's Story: The Next Chapter"](https://assets.publishing.service.gov.uk/media/6940360b5cc812f50aa4221c/E03454201_BBC_Charter_Review_2025_Accessible.pdf)
 - [DCMS, cost of TV licence fee set for 2026/27](https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627)
-- [Licence Fee Trust Statement 2025/26](https://assets.publishing.service.gov.uk/media/6a578e479e63154454413739/Licence_Fee_Trust_Statement_Accessible.pdf)
+- [Licence Fee Trust Statement 2025/26](https://assets.publishing.service.gov.uk/media/6a578e479e63154454413739/Licence_Fee_Trust_Statement_Accessible.pdf), [2024/25](https://assets.publishing.service.gov.uk/media/687679e2a8d0255f9fe28ef3/Final_Television_Licence_Fee_Trust_Statement_2024_25.pdf), [2023/24](https://assets.publishing.service.gov.uk/media/66a0fda0fc8e12ac3edb03e3/E03119946_-_HC_xxx_BBC_Wales_-_Licensing_Fee_Trust_Statement_ARA_23-24_Accessible.pdf) and [2022/23](https://assets.publishing.service.gov.uk/media/64b943e22059dc000d5d26d7/BBC_Licensing_Fee_Trust_Statement_v01_ELAY.pdf), each including the NAO report
+- [The Communications (Television Licensing) (Amendment) Regulations 2016, SI 2016/704](https://www.legislation.gov.uk/uksi/2016/704/note/made)
+- [The Register, TV licence prosecutions, 2017](https://www.theregister.com/2017/07/17/70_pc_tv_licensing_convictions_women/) (2017 prosecution figure)
 - [House of Commons Library, TV licence fee, CBP-8101](https://researchbriefings.files.parliament.uk/documents/CBP-8101/CBP-8101.pdf)
 - [Broadband TV News, Ampere Analysis estimate](https://www.broadbandtvnews.com/2026/11/23/extending-tv-licence-to-streaming-could-raise-1-6bn-for-bbc/), [The Register](https://www.theregister.com/offbeat/2026/11/25/government-may-apply-tv-license-fee-to-streaming-services-to-fund-the-bbc/5311928) and [GB News](https://www.gbnews.com/news/netflix-forced-to-pay-180-bbc-licence-fee) (press reports)
 - [Bank of England Decision Maker Panel, August 2025](https://www.bankofengland.co.uk/decision-maker-panel/2025/august-2025)
