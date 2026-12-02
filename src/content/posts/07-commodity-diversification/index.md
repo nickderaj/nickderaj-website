@@ -62,7 +62,7 @@ The curve bends away from the dashed line of independent markets: 20 random mark
 The count of effective bets is a statistical object: it comes from in-sample correlations, not from knowing what drives each market. Four checks show how far it can be trusted.
 
 - **Noise is not the problem.** Independent series of the same shape measure about 70 effective bets, not 76, and a block bootstrap puts the 41 at roughly 36 to 41.
-- **Weak links connect unrelated markets.** Of the pairs from different supply chains (24 chains grouped by hand, see below), 48% are statistically significant against 5% expected by chance, and 87% are positive. One common factor, the first principal component, explains 16.6% of variance and loads positively on 75 of the 76 markets, most heavily on base metals and steel. For example, China palm oil and US natural gas (a stand-in for power) correlate at 0.10 with a standard error of 0.045: detectable, but about 1% of variance. Removing the common factor leaves 22.5% of the cross-chain correlation.
+- **Weak links connect unrelated markets.** Of the pairs from different supply chains (24 chains grouped by hand, see below), 48% are statistically significant against 5% expected by chance, and 87% are positive. One common factor, the first principal component, explains 16.6% of variance and loads positively on 75 of the 76 markets, most heavily on base metals, steel and some chemicals. For example, China palm oil and US natural gas (a stand-in for power) correlate at 0.10 with a standard error of 0.045: detectable, but about 1% of variance. Removing the common factor leaves 22.5% of the cross-chain correlation.
 - **Some independence is stale prices.** Ten markets have a zero return in more than 8% of weeks (China blockboard 53%, ethanol 34%, China wire rod 29%). The more stale a market, the less it correlates with the others (−0.27). Dropping those ten takes the count from 41.3 to 35.2, from 66 markets.
 - **Fundamental chains give a lower count.** Grouping the 76 markets into 24 supply chains (crude and products, China ferrous, base metals, oilseeds and vegetable oils, dairy and so on) gives an average correlation of 0.39 inside a chain and 0.10 across chains. The effective bets in the chains' average returns number 19.8. The grouping is my judgement.
 
@@ -86,7 +86,7 @@ These are long/short books on the 76 real markets, long the top N and short the 
 
 - **Momentum** is negative in this sample: the neutral book has an information ratio of −0.96 with one market per leg and −0.80 with 38. The 90% interval stays below zero at every size.
 - **Reversal** is positive and rises with N: 0.77 with one market per leg, 0.92 with 10 and 1.13 with 38. Treat this one with care. Front-month series include stale prices, daily limit moves and roll gaps, which create negative autocorrelation that a trader may not be able to capture.
-- **Low volatility** has an information ratio of 0.69 with one market per leg, dips to 0.29 at 3 and returns to 0.70 at 38, with an interval that includes zero from 3 markets per leg.
+- **Low volatility** has an information ratio of 0.69 with one market per leg, dips to 0.29 at 3 and returns to 0.70 at 38, with an interval that includes zero at most sizes from 3 markets per leg up.
 - **The multi-factor blend** peaks at 0.68 with 15 per leg and falls to 0.35 at 38. Its interval includes zero at every size.
 
 The picture is noisy, because 429 weeks of data cannot separate information ratios of this size. Two things are clearer than the information ratios:
@@ -101,7 +101,7 @@ Real signals here are weak or negative, and 76 markets is too small to see the e
 
 <diversification-chart kind="simte"></diversification-chart>
 
-For the sector-neutral book, volatility falls from 39.3% with one market per leg to 8.4% at 20, 3.7% at 100 and 3.1% at 150, while the average return falls from 11.3% to 7.6% at 20, 4.3% at 100 and 3.0% at 150. From 1 to 20 markets per leg, volatility falls by 79% and the average return by 33%. From 100 to 150, volatility falls by 16% and return by 30%, so the trade-off turns against adding names. The non-neutral sort carries more volatility at every size: 11.1% against 8.4% at 20 per leg, and it takes about 45 per leg to reach what the neutral sort gets at 20, more than twice as many.
+For the sector-neutral book, volatility falls from 39.3% with one market per leg to 8.4% at 20, 3.7% at 100 and 3.1% at 150, while the average return falls from 11.3% to 7.6% at 20, 4.3% at 100 and 3.0% at 150. From 1 to 20 markets per leg, volatility falls by 79% and the average return by 33%. From 100 to 150, volatility falls by 16% and return by 30%, so the trade-off turns against adding names. From two markets per leg up, the non-neutral sort carries more volatility: 11.1% against 8.4% at 20 per leg, and it takes about 45 per leg to reach what the neutral sort gets at 20, more than twice as many.
 
 <diversification-chart kind="simir"></diversification-chart>
 
