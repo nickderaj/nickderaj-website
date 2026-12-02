@@ -447,7 +447,7 @@ function RiskChart({ d, ext }: { d: Data; ext?: boolean }) {
       ? [
           {
             id: 'real',
-            label: 'Real data ends (76 markets)',
+            label: 'Size of the real universe (76)',
             color: MUTED,
             dash: true,
             width: 1.2,
@@ -463,7 +463,7 @@ function RiskChart({ d, ext }: { d: Data; ext?: boolean }) {
     <Figure
       caption={
         ext
-          ? `Equal-risk baskets of N markets from the extended universe of ${String(d.meta.nExt)} (76 real + 224 simulated), against the equal-risk basket of all ${String(d.meta.nExt)}. Mean of random draws, shaded 10–90% for tracking error. Expressed as a share of the average market's annualised volatility (${pct(a, 0)}). Beyond 76 markets the data is simulated.`
+          ? `Equal-risk baskets of N markets from the extended universe of ${String(d.meta.nExt)} (76 real + 224 simulated), against the equal-risk basket of all ${String(d.meta.nExt)}. Mean of random draws, shaded 10–90% for tracking error. Expressed as a share of the average market's annualised volatility (${pct(a, 0)}). Tracking error is measured against the 300-market basket, so it reaches zero only at 300; a 76-market basket here is a random draw from all 300, not the real 76. Beyond 76 markets the data is simulated.`
           : `Equal-risk baskets of N randomly drawn markets from the 76 real futures, against the equal-risk basket of all 76. Mean of 200 draws, shaded 10–90% for tracking error. Expressed as a share of the average market's annualised volatility (${pct(a, 0)}). Weekly, ${d.meta.start} to ${d.meta.end}.`
       }
     >

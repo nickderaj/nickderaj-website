@@ -5,13 +5,13 @@ description: 'A commodity version of the Robeco "twenty stocks are not enough" p
 tags: ['commodities', 'diversification', 'portfolio construction']
 ---
 
-In November 2026 Blitz, Hanauer and Lohre at Robeco published _(I Can't Get No) Diversification: Why Twenty Stocks Are Not Enough_ ([SSRN 7771338](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771338)). Their argument runs in three steps.
+In November 2026 Blitz, Hanauer and Lohre at Robeco published _(I Can't Get No) Diversification: Why Twenty Stocks Are Not Enough_ ([SSRN 7771338](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7771338)). Their argument has three parts that matter here. A fourth, on long-only low-volatility portfolios, is not tested below.
 
 - Total volatility flattens after a few dozen stocks, which is where the "20 to 30 stocks" rule comes from. But total volatility mixes risk that cannot be diversified away with risk that can. Measured as tracking error against the market portfolio, risk keeps falling: about 4% at 100 stocks and still about 2% at 300, against a total volatility near 15%.
 - The same holds for long/short factor portfolios. Volatility keeps falling out to hundreds of stocks per leg, but each extra stock sits further down the ranking and dilutes the signal. For their multi-factor portfolio the information ratio rises to roughly 100 names per leg and is flat beyond that.
 - Portfolio construction matters as much as the count. Neutralising the factor scores by region and sector reached the same tracking error with about one fifth of the stocks.
 
-This post runs the same tests on commodities, where the usual basket is a handful of liquid front-curve contracts and the markets cluster far more than stocks do. It extends [How alternative commodities move together and apart](/blog/04-alternative-commodities-correlations), and the universe now includes the alternative markets: Chinese bitumen, rubber, rebar, eggs, PVC and others, plus dairy, coal and ethanol.
+This post runs similar tests on commodities, where baskets are often built from a few liquid front-curve contracts and some sectors, such as precious metals, move closely together. It extends [How alternative commodities move together and apart](/blog/04-alternative-commodities-correlations), and the universe now includes Chinese onshore markets such as bitumen, rubber, rebar, eggs and PVC, plus Western dairy, coal and ethanol. Some of these have stale prices (ethanol returns zero in 34% of weeks) and may not be tradable at size.
 
 <diversification-chart kind="tiles"></diversification-chart>
 
@@ -21,9 +21,9 @@ This post runs the same tests on commodities, where the usual basket is a handfu
 
 **Simulation beyond 76.** Free data does not contain 150 to 300 commodity markets. To reach that scale, the real universe is extended to 300 with 224 simulated markets. Each simulated market copies the common-factor and sector loadings of a randomly chosen real market and gets its own residual risk, taken from real residual history shifted in time so that it is uncorrelated with every other market. The average pairwise correlation stays at 0.12. Everything beyond 76 markets in this post is simulation, and each chart says so.
 
-**Tests**, matching the paper's exhibits: total volatility against tracking error as the number of markets N grows, random against sector-balanced selection, and long/short portfolios with N markets per leg.
+**Tests**, modelled on the paper's exhibits but not identical: total volatility and tracking error as the number of markets N grows (using random baskets rather than the paper's N largest cap-weighted stocks), sector-balanced against random selection, and long/short portfolios with N markets per leg.
 
-<callout variant="note" title="Tracking error">The volatility of the difference between a basket and the equal-risk basket of the whole universe. Each market is scaled to the same volatility, so every market has the same risk weight. The paper uses capitalisation weights, and commodities have no market cap.</callout>
+<callout variant="note" title="Tracking error">The volatility of the difference between a basket and the equal-risk basket of the whole universe. Each market is scaled to the same volatility, so every market has the same risk weight. In the paper the long-only baskets are cap-weighted and measured against the cap-weighted market portfolio, while its long/short legs are equally weighted. Commodities have no market cap, so this post uses equal-risk weights against the whole universe.</callout>
 
 <callout variant="note" title="Effective independent bets">A count of how many separate sources of risk a group of markets has, taken from the eigenvalues of the correlation matrix (the exponential of their entropy). Independent markets give a count equal to the number of markets. Identical markets give 1.</callout>
 
@@ -35,13 +35,15 @@ This post runs the same tests on commodities, where the usual basket is a handfu
 
 A single market has 29.6% volatility. An equal-risk basket of 5 random markets has 16.1%, 20 markets 12.1% and 40 markets 11.2%, against 10.8% for all 76. Basket volatility is within 10% of its final level by 25 markets. That is close to the 20-stock rule for equities.
 
-Tracking error against the 76-market basket falls much further: 12.0% with 5 markets, 5.3% with 20, 3.0% with 40, 2.3% with 50 and 1.6% with 60. Expressed as a share of one market's volatility, it needs about 20 random markets to get below 20% and about 40 to 50 to get below 10%.
+Tracking error against the 76-market basket falls much further: 12.0% with 5 markets, 5.3% with 20, 3.0% with 40, 2.3% with 50 and 1.6% with 60, and zero at 76 by construction, because the benchmark is the basket of all 76. Expressed as a share of one market's volatility, it needs about 20 random markets to get below 20% and about 40 to 50 to get below 10%.
 
 ## Extending to 300 markets
 
 <diversification-chart kind="extrisk"></diversification-chart>
 
-In the extended universe, basket volatility is 12.1% at 20 markets and 11.1% at 50, and it ends at 10.4% with all 300. Tracking error against the 300-market basket is 5.9% at 20 markets, 3.6% at 50, 2.3% at 100, 1.6% at 150 and 1.1% at 200. It is still falling at every point, while volatility moved by under a percentage point between 50 and 300 markets. In the paper's equity result, volatility of about 15% sits alongside tracking error of about 4% at 100 stocks. Here, 100 of 300 commodity markets give volatility of 10.8% and tracking error of 2.3%.
+In the extended universe, basket volatility is 12.1% at 20 markets and 11.1% at 50, and it ends at 10.4% with all 300. Tracking error against the 300-market basket is 5.9% at 20 markets, 3.6% at 50, 2.3% at 100, 1.6% at 150 and 1.1% at 200. It is still falling at every point, while volatility moved by under a percentage point between 50 and 300 markets. In the paper's equity result, volatility of about 15% sits alongside tracking error of about 4% at 100 stocks. Here, 100 of 300 commodity markets give volatility of 10.8% and tracking error of 2.3%. That 100 is a third of this universe but under a tenth of the paper's.
+
+Tracking error here is measured against the 300-market basket, so it reaches zero only at 300. A 76-market basket on this chart is a random draw from all 300, with a tracking error of 2.8%, not the 76 real markets that were the benchmark in the chart above.
 
 ## How clustered are commodities?
 
@@ -68,15 +70,17 @@ The count of effective bets is a statistical object: it comes from in-sample cor
 
 Clustering is also heavier when the market moves. In the 20% of weeks with the largest absolute basket moves the count is 22.3. Selecting weeks by the size of the common move changes correlations mechanically, so this is not clean evidence of a crisis effect: the worst 20% of weeks give 34, close to the 32 from random weeks of the same size.
 
-So the 76 markets are worth roughly 20 to 40 independent bets, depending on whether independence means statistical, after cleaning stale prices, or fundamental, and on the regime.
+So the 76 markets are worth roughly 20 to 40 independent bets, with the statistical count (41) at the top of that range. The lower figures come from cleaning stale prices and from grouping by supply chain, a count capped at 24 by construction.
 
-A practitioner makes a related point. On the Open Interest podcast ([episode 21, 8 April 2026](https://www.toptradersunplugged.com/podcast/the-hidden-edge-in-markets-no-one-is-trading-ft-tom-babbedge/)), Tom Babbedge of Gresham Quant described the quant-industry view that more markets means more diversification: "If you've got 100 markets, you should trade 200." He pushed back on it: "incrementally adding one market to your 301st market really makes no difference for diversification", because a marginal market that gets a very small allocation adds little. His own program trades "in the order of 150 markets", and he said it dropped 44 markets and added 31 last year. He also said that trading commodities on their own "maybe won't give you a very diversified portfolio" unless the manager limits capacity ("unless you marry it to a capacity discipline"), and argued that there is "as much, I would argue, even more diversification within the commodity space" than in the wider universe, where financial markets tend to move as one in macro shocks. This post tests commodity markets only, so it cannot say whether commodities diversify better than financial markets. It does agree that the number of markets is the wrong thing to count.
+A practitioner makes a related point. On the Open Interest podcast ([episode 21, 8 April 2026](https://www.toptradersunplugged.com/podcast/the-hidden-edge-in-markets-no-one-is-trading-ft-tom-babbedge/)), Tom Babbedge of Gresham Quant described the quant-industry view that more markets means more diversification: "If you've got 100 markets, you should trade 200." He pushed back on it: "incrementally adding one market to your 301st market really makes no difference for diversification", because a marginal market that gets a very small allocation adds little. His own program trades "in the order of 150 markets", and he said it dropped 44 markets and added 31 in 2025. He also said that trading commodities on their own "maybe won't give you a very diversified portfolio" unless the manager limits capacity ("unless you marry it to a capacity discipline"), and argued that there is "as much, I would argue, even more diversification within the commodity space" than in the wider universe. He said financialised markets such as FX indices and fixed income tend to collapse into one bet in macro shocks, which less financialised commodities sidestep.
+
+This post tests commodity markets only, so it cannot say whether commodities diversify better than financial markets. It does not model his capacity point either, and its tracking-error results show gains continuing out to hundreds of equal-risk markets, so the two views are related but not the same.
 
 ## Does sector balance help?
 
 <diversification-chart kind="strat"></diversification-chart>
 
-Choosing markets in proportion to the sector mix lowers tracking error at every size, but only modestly: at 20 markets 4.9% against 5.3% for a random draw, and at 40 markets 2.8% against 3.0%. Getting below 20% of a single market's volatility takes 15 stratified markets against 20 random ones. The paper found a much larger gain from region-sector neutralisation (a fifth of the stocks), and a sort based on factor scores is where it matters most.
+Choosing markets in proportion to the sector mix lowers tracking error at every size, but only modestly: at 20 markets 4.9% against 5.3% for a random draw, and at 40 markets 2.8% against 3.0%. Getting below 20% of a single market's volatility takes 15 stratified markets against 20 random ones. The paper's much larger gain comes from neutralising factor scores by region and sector before a long/short sort (about one fifth of the stocks for the same tracking error), which is a different test from choosing a basket in proportion to sector weights. The long/short sections below test the closer analogue.
 
 ## Long/short portfolios on real data
 
@@ -105,7 +109,7 @@ For the sector-neutral book, volatility falls from 39.3% with one market per leg
 
 <diversification-chart kind="simir"></diversification-chart>
 
-The neutral information ratio rises from 0.29 with one market per leg to 0.90 at 20, 1.11 at 50 and 1.16 at 100, then drops to 0.97 at 150, when each leg is half the universe. The non-neutral sort peaks lower and earlier, at 0.86 with 50 per leg. So in this 300-market universe the best book holds 75 to 100 markets per leg, a quarter to a third of the universe, the same order of magnitude as the paper's roughly 100 stocks per leg for 1,500.
+The neutral information ratio rises from 0.29 with one market per leg to 0.90 at 20, 1.11 at 50 and 1.16 at 100, then drops to 0.97 at 150, when each leg is half the universe. The non-neutral sort peaks lower and earlier, at 0.86 with 50 per leg. With an assumed signal strength, the neutral information ratio is roughly flat from 50 to 100 markets per leg (1.11 to 1.16, with overlapping intervals) and falls at 150. In the paper the multi-factor ratio levels off from about 100 stocks per leg, around 7% of its 1,500-stock universe. Here the plateau starts at about a sixth to a third of the universe. Where it starts depends on the assumed signal, so it is a feature of the simulation, not a commodity result.
 
 ## Limits
 
@@ -117,9 +121,9 @@ The neutral information ratio rises from 0.29 with one market per leg to 0.90 at
 
 ## Conclusion
 
-The risk-side argument of the Robeco paper carries over to commodities. Total volatility flattens after about 25 markets, but tracking error against the whole universe keeps falling out to hundreds of markets. In a long/short book, volatility keeps falling while the average return dilutes, a sector-neutral sort beats a plain one, and in a 300-market simulation the information ratio peaks at 75 to 100 markets per leg. The logic is the same as for equities.
+The risk-side argument of the Robeco paper carries over to commodities. Total volatility flattens after about 25 markets, but tracking error against the whole universe keeps falling out to hundreds of markets. In a long/short book, volatility keeps falling while the average return dilutes, a sector-neutral sort has lower volatility on real data and a higher information ratio in the simulation, where for an assumed signal strength the information ratio plateaus at 50 to 100 markets per leg and falls beyond. The logic is the same as for equities.
 
-The canvas is smaller. The paper draws on 1,500 stocks. I could find 76 free commodity futures with continuous history, so breadth is capped by the markets that exist and can be traded, not only by diminishing returns. Commodities also have no natural market portfolio to measure diversification against, and the count of independent bets depends on the definition: 41 statistically, 35 after removing stale markets, about 20 for 24 supply chains, and 22 in the weeks with the biggest moves. Seventy-six markets are worth roughly 20 to 40 independent bets.
+The canvas is smaller. The paper draws on 1,500 stocks. I could find 76 free commodity futures with continuous history, so breadth is capped by the markets that exist and can be traded, not only by diminishing returns. Commodities also have no natural market portfolio to measure diversification against, and the count of independent bets depends on the definition: 41 statistically, 35 after removing stale markets, and about 20 across 24 hand-grouped supply chains (a count capped at 24 by construction). In the weeks with the biggest moves the count falls to 22, though that is largely a selection effect. Seventy-six markets are worth roughly 20 to 40 independent bets, with the statistical count at the top of that range.
 
 What this post cannot conclude is the return side. Price-based signals on the real data are noisy or negative, and carry, the signal that prompted the study, needs futures-curve data I do not have. The shape of the information-ratio curve comes from a simulation with an assumed signal strength. Whether alternative commodity markets add return, and not only lower risk, is an open question.
 
