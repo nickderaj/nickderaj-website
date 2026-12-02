@@ -93,6 +93,21 @@ let cache: Promise<Data> | undefined;
 const load = (dir: string): Promise<Data> =>
   (cache ??= fetch(`${dir}/diversification.json`).then((r) => r.json() as Promise<Data>));
 
+function useNarrow() {
+  const [narrow, setNarrow] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < 640,
+  );
+  useEffect(() => {
+    const f = () => {
+      setNarrow(window.innerWidth < 640);
+    };
+    window.addEventListener('resize', f);
+    return () => {
+      window.removeEventListener('resize', f);
+    };
+  }, []);
+  return narrow;
+}
 const at = (a: number[] | undefined, i: number) => a?.[i] ?? 0;
 const f1 = (v: number) => v.toFixed(1);
 const f2 = (v: number) => v.toFixed(2).replace('-', '−');
@@ -116,7 +131,10 @@ const Figure = ({
   scroll?: number;
 }) => (
   <figure className="not-prose border-border bg-card my-8 rounded-lg border p-3">
-    <div className="overflow-x-auto">
+    <div
+      className="overflow-x-auto"
+      {...(scroll ? { tabIndex: 0, role: 'region', 'aria-label': 'Scrollable chart' } : {})}
+    >
       <div style={scroll ? { minWidth: scroll } : undefined}>{children}</div>
     </div>
     {caption ? (
@@ -185,8 +203,9 @@ function LineChart({
   marks?: { x: number; y: number; label: string; color: string }[];
 }) {
   const [hov, setHov] = useState<number | null>(null);
-  const W = w;
-  const m = { l: 46, r: 12, t: 12, b: 38 };
+  const narrow = useNarrow();
+  const W = narrow ? Math.min(w, 380) : w;
+  const fsz = narrow ? Math.max(fs, 10) : fs;
   const allX = lines.flatMap((l) => l.pts.map((p) => p[0]));
   const allY = lines.flatMap((l) => [
     ...l.pts.map((p) => p[1]),
@@ -196,6 +215,12 @@ function LineChart({
   const xd = xDomain ?? [Math.min(...allX), Math.max(...allX)];
   const yd = yDomain ?? [Math.min(...allY), Math.max(...allY)];
   const yPad = yDomain ? 0 : (yd[1] - yd[0]) * 0.06;
+  const yTicks = scaleLinear()
+    .domain([yd[0] - yPad, yd[1] + yPad])
+    .range([h - 38, 12])
+    .ticks(5);
+  const labelW = Math.max(...yTicks.map((t) => yFmt(t).length)) * fsz * 0.62;
+  const m = { l: Math.max(46, labelW + 24), r: 12, t: 12, b: 38 };
   const xs = scaleLinear()
     .domain(xd)
     .range([m.l, W - m.r]);
@@ -204,7 +229,6 @@ function LineChart({
     .domain([yd[0] - yPad, yd[1] + yPad])
     .range([h - m.b, m.t]);
   const xTicks: number[] = time ? yearTicks(xd[0], xd[1]) : xs.ticks(8);
-  const yTicks = ys.ticks(5);
   const path = (pts: [number, number][]) =>
     pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${ys(p[1]).toFixed(1)}`).join('');
   const first = lines[0];
@@ -227,6 +251,7 @@ function LineChart({
             );
           return [{ label: l.label, color: l.color, v: p[1] }];
         });
+  const leftHalf = nearest != null && xs(nearest) < (m.l + W - m.r) / 2;
   const fx = xFmt ?? ((v: number) => (time ? new Date(v).getUTCFullYear().toString() : String(v)));
   return (
     <div className="relative">
@@ -234,7 +259,7 @@ function LineChart({
         viewBox={`0 0 ${String(W)} ${String(h)}`}
         className="h-auto w-full"
         role="img"
-        aria-label={`${yLabel} against ${xLabel}`}
+        aria-label={`${yLabel} against ${xLabel}: ${lines.map((l) => l.label).join(', ')}`}
         onMouseLeave={() => {
           setHov(null);
         }}
@@ -245,7 +270,7 @@ function LineChart({
           setHov(v);
         }}
       >
-        <g fontFamily="var(--font-mono)" fontSize={fs} fill={MUTED}>
+        <g fontFamily="var(--font-mono)" fontSize={fsz} fill={MUTED}>
           {yTicks.map((t) => (
             <g key={t}>
               <line x1={m.l} x2={W - m.r} y1={ys(t)} y2={ys(t)} stroke={BORDER} />
@@ -344,7 +369,9 @@ function LineChart({
         ) : null}
       </svg>
       {nearest != null ? (
-        <div className="bg-popover text-popover-foreground border-border pointer-events-none absolute top-2 right-2 rounded border px-2 py-1 font-mono text-[10px] leading-snug shadow">
+        <div
+          className={`bg-popover text-popover-foreground border-border pointer-events-none absolute top-2 ${leftHalf ? 'right-2' : 'left-12'} rounded border px-2 py-1 font-mono text-[10px] leading-snug shadow`}
+        >
           <div className="mb-0.5 opacity-70">
             {tooltipX ? tooltipX(nearest) : `${xLabel}: ${fx(nearest)}`}
           </div>
@@ -401,12 +428,18 @@ function Tiles({ d }: { d: Data }) {
     },
   ];
   return (
-    <div className="not-prose my-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+    <div
+      role="group"
+      aria-label="Key figures"
+      className="not-prose my-8 grid grid-cols-2 gap-3 sm:grid-cols-4"
+    >
       {tiles.map((t) => (
-        <div key={t.label} className="border-border bg-card rounded-lg border p-3">
-          <div className="font-mono text-2xl font-semibold tracking-tight" style={{ color: t.c }}>
-            {t.big}
-          </div>
+        <div
+          key={t.label}
+          className="border-border bg-card rounded-lg border p-3"
+          style={{ borderTop: `3px solid ${t.c}` }}
+        >
+          <div className="font-mono text-2xl font-semibold tracking-tight">{t.big}</div>
           <div className="text-muted-foreground mt-1 text-xs leading-snug">{t.label}</div>
         </div>
       ))}
@@ -571,7 +604,7 @@ function Heat({ d }: { d: Data }) {
   return (
     <Figure
       scroll={600}
-      caption="Weekly return correlations of the 76 real futures, grouped by sector (within each sector, Western contracts first, then Chinese). Blue is positive, red negative. Hover a cell for the pair."
+      caption="Weekly return correlations of the 76 real futures, grouped by sector (within each sector, Western contracts first, then Chinese). Blue is positive, red negative. Hover or tap a cell for the pair; on a phone, scroll sideways for the full matrix."
     >
       <svg
         viewBox={`0 0 ${String(W)} ${String(H)}`}
@@ -614,9 +647,23 @@ function Heat({ d }: { d: Data }) {
                 onMouseEnter={() => {
                   setHov([i, j]);
                 }}
+                onClick={() => {
+                  setHov([i, j]);
+                }}
               />
             )),
           )}
+          {hov ? (
+            <rect
+              x={left + hov[1] * cell}
+              y={top + hov[0] * cell}
+              width={cell - 0.4}
+              height={cell - 0.4}
+              fill="none"
+              stroke={FG}
+              strokeWidth={1.2}
+            />
+          ) : null}
         </g>
       </svg>
       <div className="text-muted-foreground mt-1 h-4 font-mono text-[11px]">
@@ -642,11 +689,12 @@ function Bets({ d }: { d: Data }) {
     { k: 'all', label: 'All 76 markets', c: FG },
   ];
   const max = 80;
-  const W = 640;
-  const left = 124;
+  const narrow = useNarrow();
+  const W = narrow ? 420 : 640;
+  const left = narrow ? 112 : 124;
   const sx = scaleLinear()
     .domain([0, max])
-    .range([left, W - 110]);
+    .range([left, W - (narrow ? 124 : 110)]);
   return (
     <Figure caption="Grey bar: number of markets. Coloured bar: effective independent bets (entropy of the correlation-matrix eigenvalues).">
       <svg
@@ -888,7 +936,7 @@ function SimIr({ d }: { d: Data }) {
   ];
   return (
     <Figure
-      caption={`Information ratio of the simulated long/short book as markets per leg grow (24 runs per point, shaded 10–90%). The level depends on the assumed information coefficient (${String(d.meta.ic)}); the shape does not.`}
+      caption={`Information ratio of the simulated long/short book as markets per leg grow (72 runs per point, shaded 10–90%). The level depends on the assumed information coefficient (${String(d.meta.ic)}); the shape does not.`}
     >
       <LineChart
         lines={lines}

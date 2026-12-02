@@ -73,10 +73,18 @@ function strat(sec, k) {
   const q = keys.map((s) => (k * by[s].length) / sec.length);
   const base = q.map(Math.floor);
   let left = k - base.reduce((a, b) => a + b, 0);
-  const order = q.map((v, i) => [v - Math.floor(v), i]).sort((a, b) => b[0] - a[0]);
-  for (const [, i] of order) {
-    if (left <= 0) break;
+  // remaining slots are drawn at random with probability proportional to each sector's fractional part
+  const rem = q.map((v) => v - Math.floor(v));
+  while (left > 0) {
+    const tot = rem.reduce((a, b) => a + b, 0);
+    let u = rnd() * tot;
+    let i = 0;
+    while (i < rem.length - 1 && u >= rem[i]) {
+      u -= rem[i];
+      i++;
+    }
     base[i]++;
+    rem[i] = 0;
     left--;
   }
   const out = [];
@@ -366,21 +374,14 @@ for (let i = 0; i < n; i++) {
   const s = sec[i];
   const Fi = Z.map((z, t) => (Fsum[t] - z[i]) / (n - 1));
   const Si = Z.map((z, t) => (Ssum[s][t] - z[i]) / (secIdx[s].length - 1));
-  // orthogonalise sector factor to market factor
-  const bs =
-    ols2(
-      Si,
-      Fi,
-      Fi.map(() => 0),
-    )[0] || 0;
-  const so = Si.map((v, t) => v - bs * Fi[t]);
+  // the sector factor is the raw leave-one-out sector average; the joint regression on both factors handles the overlap
   const [b, g] = ols2(
     Z.map((z) => z[i]),
     Fi,
-    so,
+    Si,
   );
-  loads.push({ b, g, bs });
-  resid.push(Z.map((z, t) => z[i] - b * Fi[t] - g * so[t]));
+  loads.push({ b, g });
+  resid.push(Z.map((z, t) => z[i] - b * Fi[t] - g * Si[t]));
 }
 const residSd = resid.map((r) => std(r));
 console.log(
@@ -395,14 +396,7 @@ console.log(
 const Fall = Z.map((z) => mean(z));
 const Sall = {};
 for (const s of SECTORS) {
-  const S = Z.map((z) => mean(secIdx[s].map((i) => z[i])));
-  const f =
-    ols2(
-      S,
-      Fall,
-      Fall.map(() => 0),
-    )[0] || 0;
-  Sall[s] = S.map((v, t) => v - f * Fall[t]);
+  Sall[s] = Z.map((z) => mean(secIdx[s].map((i) => z[i])));
 }
 function buildExtended() {
   const K = M_EXT - n;
@@ -474,20 +468,26 @@ function bootIr(r, B = 200, block = 13) {
   for (let b = 0; b < B; b++) {
     const s = [];
     while (s.length < nn) {
-      const st = Math.floor(rnd() * (nn - block));
+      const st = Math.floor(rnd() * (nn - block + 1));
       for (let j = 0; j < block && s.length < nn; j++) s.push(r[st + j]);
     }
     o.push(irOf(s));
   }
   return [r3(quant(o, 0.05)), r3(quant(o, 0.95))];
 }
-const summarise = (rets, grid, ci) => ({
-  k: grid,
-  ir: rets.map((r) => r3(irOf(r))),
-  vol: rets.map((r) => r3(std(r) * avgAnnVol)),
-  mean: rets.map((r) => r3(mean(r) * Math.sqrt(52) * avgAnnVol)),
-  ...(ci ? { lo: rets.map((r) => bootIr(r)[0]), hi: rets.map((r) => bootIr(r)[1]) } : {}),
-});
+// scale: dispersion of the unit the returns are measured in (1 for standardised returns; for volatility-scaled
+// real returns it is the pooled standard deviation of the scaled returns, which is above 1 because trailing
+// volatility is a noisy estimate)
+const summarise = (rets, grid, ci, scale = 1) => {
+  const b = ci ? rets.map((r) => bootIr(r)) : null;
+  return {
+    k: grid,
+    ir: rets.map((r) => r3(irOf(r))),
+    vol: rets.map((r) => r3((std(r) / scale) * avgAnnVol)),
+    mean: rets.map((r) => r3((mean(r) / scale) * Math.sqrt(52) * avgAnnVol)),
+    ...(b ? { lo: b.map((x) => x[0]), hi: b.map((x) => x[1]) } : {}),
+  };
+};
 
 // ---------- 3b: real price-based signals ----------
 const LB = 52,
@@ -535,6 +535,8 @@ const transform = (v, neutral) => {
   return out;
 };
 const gridSig = [1, 2, 3, 5, 8, 10, 15, 20, 25, 30, 38];
+const sdX = std(sig.X.flat());
+console.log('pooled std of volatility-scaled real returns', r3(sdX));
 function realScores(neutral) {
   const sc = { mom: [], rev: [], lowvol: [], multi: [] };
   for (let t = 0; t < sig.X.length; t++) {
@@ -557,6 +559,7 @@ for (const neutral of [true, false]) {
       lsReturns(sc[name], sig.X, gridSig),
       gridSig,
       true,
+      sdX,
     );
   }
 }
@@ -587,7 +590,7 @@ const gridSim = [1, 2, 3, 5, 10, 20, 30, 50, 75, 100, 150];
 const shSec = Math.min(0.6, momSectorShare);
 const icPrime = IC / Math.sqrt(1 - shSec);
 const simRuns = { neutral: [], non: [] };
-const REPS = 8;
+const REPS = 24;
 for (const u of universes) {
   const M = u.secs.length;
   const sIdx = {};
