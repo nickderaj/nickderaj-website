@@ -23,7 +23,7 @@ describe('App routing', () => {
 
   it('lists the posts on /blog', () => {
     renderAt('/blog');
-    expect(posts.length).toBe(6);
+    expect(posts.length).toBe(7);
     expect(screen.getByRole('heading', { name: 'Writing' })).toBeInTheDocument();
   });
 

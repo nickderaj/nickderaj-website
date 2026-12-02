@@ -9,6 +9,7 @@ import rehypeSlug from 'rehype-slug';
 import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import type { AltChartKind } from './AltCorrelationChart.tsx';
+import type { DiversificationChartKind } from './DiversificationChart.tsx';
 import type { TvLicenceChartKind } from './TvLicenceChart.tsx';
 import type { UkTaxChartKind } from './UkTaxChart.tsx';
 
@@ -17,6 +18,9 @@ const CommodityRatioChart = lazy(() =>
 );
 const AltCorrelationChart = lazy(() =>
   import('./AltCorrelationChart.tsx').then((m) => ({ default: m.AltCorrelationChart })),
+);
+const DiversificationChart = lazy(() =>
+  import('./DiversificationChart.tsx').then((m) => ({ default: m.DiversificationChart })),
 );
 const GoldRealYieldChart = lazy(() =>
   import('./GoldRealYieldChart.tsx').then((m) => ({ default: m.GoldRealYieldChart })),
@@ -170,6 +174,11 @@ export function Markdown({ content, postSlug = '' }: { content: string; postSlug
     'alt-chart': ({ kind }: { kind?: string }) => (
       <Suspense fallback={Fallback}>
         <AltCorrelationChart kind={(kind ?? 'stats') as AltChartKind} />
+      </Suspense>
+    ),
+    'diversification-chart': ({ kind }: { kind?: string }) => (
+      <Suspense fallback={Fallback}>
+        <DiversificationChart kind={(kind ?? 'tiles') as DiversificationChartKind} />
       </Suspense>
     ),
     'gold-chart': ({ kind }: { kind?: string }) => (
