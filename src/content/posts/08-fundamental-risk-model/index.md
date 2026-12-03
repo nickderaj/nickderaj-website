@@ -42,7 +42,7 @@ With 93 stocks, $\Sigma$ would have 4,371 distinct entries to estimate. The fact
 
 ## Data and universe
 
-The universe is the Nasdaq-100 (the index behind QQQ). I assembled a list of 98 of its tickers by hand, from memory, so it may not match the current membership exactly. Of those, 93 have a full price history over the 5 years from December 2021 to December 2026, so 93 stocks is the count, not 100. ARM, CEG, EA, GEHC and WBD were dropped for short or incomplete histories. The list is a set of survivors by construction, since a current membership is applied to the past, which makes the stocks look a little more stable than a real point-in-time universe would be.
+The universe is the Nasdaq-100 (the index behind QQQ). The list has 98 tickers, which may differ from the index's exact membership on any given date. Of those, 93 have a full price history over the 5 years from December 2021 to December 2026, so 93 stocks is the count, not 100. ARM, CEG, EA, GEHC and WBD were dropped for short or incomplete histories. The list is a set of survivors by construction, since a current membership is applied to the past, which makes the stocks look a little more stable than a real point-in-time universe would be.
 
 Prices are daily adjusted closes from Yahoo Finance, and returns are log returns, 1,254 days in all. The first year is used to build characteristics and a further 120 days to warm up the volatility estimates, leaving **882 out-of-sample days**, from roughly mid-2023 to December 2026. Every number in the tests below is out of sample in the sense that the forecast for a day only uses data from before that day.
 
