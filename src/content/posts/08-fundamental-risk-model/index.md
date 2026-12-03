@@ -18,7 +18,9 @@ It is a teaching build, not a production model and not a trading strategy. The c
   <li><a href="#does-it-forecast-risk">Does it forecast risk?</a></li>
   <li><a href="#where-the-factor-model-does-not-win">Where the factor model does not win</a></li>
   <li><a href="#what-the-model-is-for">What the model is for</a></li>
+  <li><a href="#what-it-could-be-used-for">What it could be used for</a></li>
   <li><a href="#limits">Limits</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
 </table-of-contents>
 
 ## The pipeline
@@ -128,7 +130,18 @@ The usual argument for a factor model is that a sample covariance matrix is nois
 
 Both models find a portfolio with much lower volatility than the equal-weight index (17.3%). But the sample covariance matrix finds a better one, with 12.5% realised against 13.6%, and its forecast is only about 4% too low. Here the simple baseline wins.
 
-I do not think this means factor models are not worth building, but this build does not show their advantage. Two likely reasons, which I did not test: 93 stocks against roughly 130 effective days of EWMA data is not the regime where a sample covariance matrix breaks down (that is when the stock count is much bigger than the history), and my factor model is crude, with hand-made sectors and no fundamentals such as value or leverage. It also ignores correlation between residuals, which the 39% average $R^2$ suggests is substantial. Correlation between the residuals of two stocks in the same industry is something a sample covariance matrix captures and this model sets to zero.
+That is a long window for 93 stocks, though. A sample covariance matrix breaks down when the stock count is large relative to the data, and 93 stocks against roughly 130 effective days of EWMA data is not that regime. I can move toward it with the same data by shortening the half-life, which shrinks the effective sample. I reran the minimum-variance test at four half-lives, scaling the idiosyncratic half-life with it (10, 30, 60 and 120 days).
+
+| Half-life (days) | Effective days | Realised vol, factor model | Realised vol, sample covariance | Bias, factor model | Bias, sample covariance |
+| ---------------: | -------------: | -------------------------: | ------------------------------: | -----------------: | ----------------------: |
+|               20 |            ~29 |                      14.5% |                           13.7% |               1.04 |                    1.12 |
+|               45 |            ~65 |                      14.0% |                           13.1% |               1.01 |                    1.08 |
+|               90 |           ~130 |                      13.6% |                           12.5% |               0.97 |                    1.04 |
+|              180 |           ~260 |                      12.9% |                           12.3% |               0.91 |                    1.00 |
+
+The sample covariance matrix still produces the lower-risk portfolio at every half-life, so its noise has not yet cost it in realised volatility. What changes is its forecast. As the window shortens, it increasingly understates the risk of the portfolio it built: at a 20-day half-life it forecast 12.1% and the portfolio realised 13.7%, a bias of 1.12. That is the signature of an optimiser fitting noise. The factor model's bias stays within 0.91 to 1.04, but it errs on both sides, since it overstates risk at the longest window.
+
+I do not think this means factor models are not worth building, but this build does not show a forecasting advantage. My factor model is also crude: hand-made sectors, three styles and no fundamentals such as value or leverage. It ignores correlation between residuals, which the 39% average $R^2$ suggests is substantial. Correlation between the residuals of two stocks in the same industry is something a sample covariance matrix captures and this model sets to zero.
 
 ## What the model is for
 
@@ -149,6 +162,18 @@ Shares are percentages of each portfolio's forecast variance and add to 100%. A 
 
 The semiconductor-only portfolio is a check of the forecast: its 54.8% volatility forecast compares with 63% realised over the last 60 days and 51% over the last 252 days, for the same 17 stocks.
 
+## What it could be used for
+
+The tests above only covered forecasting and decomposition. The same three objects, $B$, $\Omega$ and $\sigma$, plus the daily factor returns from step 2, support several other jobs. I have not tested any of these here.
+
+- **Attribution.** Because the residuals are defined by the regression, a portfolio's return on any day splits exactly into a factor part and a stock-specific part: $w^\top r = (B^\top w)^\top f + w^\top \epsilon$. Summed over days, this shows how much of a period's profit came from the market, from sectors, from styles and from picking individual stocks.
+- **Hedging.** The factor-mimicking portfolios are tradable baskets with a unit exposure to one factor and none to the others. A book with an unwanted exposure, like the beta in the momentum long/short portfolio above, can be hedged by trading the matching basket against it, with the size taken from $B^\top w$.
+- **Portfolio construction.** $\Sigma = B\,\Omega\,B^\top + \mathrm{diag}(\sigma^2)$ is the input an optimiser needs. Beyond minimum variance, it can limit the exposure to each factor, or cap the share of forecast variance that comes from one sector.
+- **Scenarios.** A shock to one or more factors, say the market down 10% and semiconductors down a further 5%, maps to a portfolio loss through its exposures. The loss is linear in the exposures and says nothing about how the shock arrives or whether the loadings hold in a crisis.
+- **Sizing and monitoring.** A daily volatility forecast can scale positions to a volatility target, and a drift in the factor exposures or in the share of idiosyncratic risk is a cheap early warning that a portfolio is not what it was meant to be.
+
+For a small universe like this one, attribution, hedging and scenarios are the more natural uses, since they only need $B$ and $f$. The risk forecasts themselves are the part where a simple sample covariance matrix did as well, as the tests showed.
+
 ## Limits
 
 - **The universe is small and survivor-biased.** It is 93 current Nasdaq-100 stocks, applied to the past, and it is mostly large-cap growth. The Nasdaq-100 is also concentrated in technology, so sector factors are thin: the utilities and energy factor is estimated from 6 stocks, and the 8 sector buckets are my own judgement.
@@ -157,3 +182,13 @@ The semiconductor-only portfolio is a check of the forecast: its 54.8% volatilit
 - **The tests have limited power.** 882 days and 300 portfolios that overlap in the same 93 stocks give a rough picture. The ±10% band around a bias statistic of 1 is about four standard errors on each side for any single portfolio, which is a loose test.
 - **Nothing here is a trading result.** There are no costs, no point-in-time constituents and no returns forecast. The long-only minimum-variance portfolio is a risk test, not a strategy.
 - **I did not check the factor model against any commercial model.** The comparison is only with an EWMA sample covariance matrix built from the same data.
+
+## Conclusion
+
+Figure 4.2 really is the whole pipeline. Characteristics become a loadings matrix, a daily cross-sectional regression turns returns into factor and idiosyncratic returns, and two moving averages turn those into $\Omega$ and $\sigma$. On 93 Nasdaq-100 stocks that was enough for forecasts within a few percent of realised volatility on most portfolios over 882 out-of-sample days. It explained risk better than it forecast it, and it did not beat an EWMA sample covariance matrix on forecasting, even when I shortened the window to push the problem toward the regime where a factor model should help.
+
+**What I would expect with more stocks.** A sample covariance matrix for $n$ stocks has $n(n+1)/2$ entries and is estimated from the same few hundred days of data. At 93 stocks that is 4,371 entries; at 500 stocks it is 125,250. The factor model's parameter count grows only with the number of factors and stocks. So I expect the gap to open as the universe grows: the sample covariance matrix's forecasts for optimised portfolios get worse, while the factor model's stay roughly calibrated. The half-life test points the same way, since the sample covariance matrix's bias rose from 1.00 to 1.12 as its effective sample shrank, while the factor model's rose less, from 0.91 to 1.04. I have not run it on a large universe, so this is an expectation, not a result.
+
+**Would it beat EWMA?** On calibration, and probably on the realised risk of optimised portfolios, I expect a clear win at a few hundred stocks, provided the factor model is better than this one. On everything else I would be more cautious. The stronger baseline is not a raw EWMA but a shrunk sample covariance matrix, and a good one is hard to beat on pure forecasting. The factor model's lasting advantage is that its risk has names: you can see that a portfolio is 39% beta, hedge it with a factor-mimicking basket, and attribute its return afterwards.
+
+The pieces to improve are boxes in Figure 4.2: real market caps and fundamentals for $B$, shrinkage and serial-correlation adjustments for $\Omega$, and a model for residual correlation. The next test I would run is the same exercise on a few hundred stocks, with point-in-time constituents.
