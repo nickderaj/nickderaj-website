@@ -10,6 +10,7 @@ import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import type { AltChartKind } from './AltCorrelationChart.tsx';
 import type { DiversificationChartKind } from './DiversificationChart.tsx';
+import type { RiskModelChartKind } from './RiskModelChart.tsx';
 import type { TvLicenceChartKind } from './TvLicenceChart.tsx';
 import type { UkTaxChartKind } from './UkTaxChart.tsx';
 
@@ -27,6 +28,9 @@ const GoldRealYieldChart = lazy(() =>
 );
 const RiemannChart = lazy(() =>
   import('./RiemannChart.tsx').then((m) => ({ default: m.RiemannChart })),
+);
+const RiskModelChart = lazy(() =>
+  import('./RiskModelChart.tsx').then((m) => ({ default: m.RiskModelChart })),
 );
 const TvLicenceChart = lazy(() =>
   import('./TvLicenceChart.tsx').then((m) => ({ default: m.TvLicenceChart })),
@@ -195,6 +199,11 @@ export function Markdown({ content, postSlug = '' }: { content: string; postSlug
               : 'industries'
           }
         />
+      </Suspense>
+    ),
+    'risk-chart': ({ kind }: { kind?: string }) => (
+      <Suspense fallback={Fallback}>
+        <RiskModelChart kind={(kind ?? 'pipeline') as RiskModelChartKind} />
       </Suspense>
     ),
     'tv-licence-chart': ({ kind }: { kind?: string }) => (
