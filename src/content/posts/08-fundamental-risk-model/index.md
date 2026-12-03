@@ -19,7 +19,6 @@ It is a teaching build, not a production model and not a trading strategy. The c
   <li><a href="#where-the-factor-model-does-not-win">Where the factor model does not win</a></li>
   <li><a href="#what-the-model-is-for">What the model is for</a></li>
   <li><a href="#limits">Limits</a></li>
-  <li><a href="#reproduce-it">Reproduce it</a></li>
 </table-of-contents>
 
 ## The pipeline
@@ -158,14 +157,3 @@ The semiconductor-only portfolio is a check of the forecast: its 54.8% volatilit
 - **The tests have limited power.** 882 days and 300 portfolios that overlap in the same 93 stocks give a rough picture. The ±10% band around a bias statistic of 1 is about four standard errors on each side for any single portfolio, which is a loose test.
 - **Nothing here is a trading result.** There are no costs, no point-in-time constituents and no returns forecast. The long-only minimum-variance portfolio is a risk test, not a strategy.
 - **I did not check the factor model against any commercial model.** The comparison is only with an EWMA sample covariance matrix built from the same data.
-
-## Reproduce it
-
-The whole model is one Python script, `scripts/risk-model.py` in this site's repository, which downloads prices with `yfinance` and writes the JSON file the charts on this page read.
-
-```bash
-pip install yfinance pandas numpy scipy
-python3 scripts/risk-model.py
-```
-
-The weighted regression, the sector constraint, the EWMA estimators, the 300-portfolio test and the minimum-variance test are each a few lines. The point of the exercise was to see how short the path from characteristics to a covariance matrix is: the book's Figure 4.2 really is the whole pipeline, and everything else in a production model is a better version of one of its boxes.
